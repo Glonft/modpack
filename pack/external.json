@@ -294,13 +294,6 @@
     "_mod": "Create: Pattern Schematics"
   },
   {
-    "path": "mods/create_progressive_assembly_sable-0.15.13.jar",
-    "own": "own/mods/create_progressive_assembly_sable-0.15.13.jar",
-    "sha1": "0831751af2e90e57678eb46868f7cb39a9568743",
-    "size": 111259,
-    "_mod": "create_progressive_assembly_sable-0.15.13"
-  },
-  {
     "path": "mods/create_radar-5.1.3-1.21.1.jar",
     "url": "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar",
     "sha1": "97223db64a0521016b4e906be02dc919cb60019e",
@@ -511,11 +504,11 @@
     "_mod": "Create: Design n' Decor"
   },
   {
-    "path": "mods/diorama-0.11.0+neoforge-1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/NdN1l4hm/diorama-0.11.0%2Bneoforge-1.21.1.jar",
-    "sha1": "91f9d5920985da83bf4272133d9bd32f3bc7b029",
-    "size": 1621856,
-    "_mod": "Diorama"
+    "path": "mods/diorama-0.12.0-neoforge-1.21.1.jar",
+    "own": "own/mods/diorama-0.12.0-neoforge-1.21.1.jar",
+    "sha1": "ada0f21e096c66f5b172760f82669572ca9a2579",
+    "size": 1840950,
+    "_mod": "diorama-0.12.0-neoforge-1.21.1"
   },
   {
     "path": "mods/displaydelight-1.7.0.jar",
