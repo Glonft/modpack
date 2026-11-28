@@ -23,21 +23,21 @@
   },
   "appearance": {
     "colors": {
-      "bg": "#120e1f",
-      "card": "#1b1530",
-      "accent": "#9b7bff",
-      "second": "#f5c542"
+      "bg": "#0c1220",
+      "card": "#141c2e",
+      "accent": "#4fb3ff",
+      "second": "#7ee0c3"
     },
-    "theme": "violet",
-    "themeName": "Fiolet",
+    "theme": "ocean",
+    "themeName": "Ocean",
     "icon": "site/launcher/icon-6f29c503de7c.png",
     "tiles": {
-      "opacity": 50,
+      "opacity": 40,
       "blur": true
     },
     "appName": "SteamLine SMP",
     "background": {
-      "file": "site/launcher/bg-b73583c0bd96.png",
+      "file": "site/launcher/bg-8402091fcb9b.webp",
       "dim": 40,
       "blur": 0
     },
