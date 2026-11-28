@@ -1163,11 +1163,11 @@
     "_mod": "sophisticatedbackpacks-1.21.1-3.26.23.2263"
   },
   {
-    "path": "mods/sophisticatedcore-1.21.1-1.5.42.2496.jar",
-    "own": "own/mods/sophisticatedcore-1.21.1-1.5.42.2496.jar",
-    "sha1": "b958eba95fecd8128c98f0ba2828340d7a7c61cd",
-    "size": 1856954,
-    "_mod": "sophisticatedcore-1.21.1-1.5.42.2496"
+    "path": "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/h272jVeM/sophisticatedcore-1.21.1-1.5.43.2504.jar",
+    "sha1": "f85718b839c7d330a8b8574de759d7edf13da672",
+    "size": 1856959,
+    "_mod": "Sophisticated Core"
   },
   {
     "path": "mods/struts-1.3.1.jar",
