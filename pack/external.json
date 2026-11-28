@@ -1019,7 +1019,8 @@
     "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/x1qZNOsZ/reeses-sodium-options-neoforge-2.2.7-beta.1%2Bmc1.21.1.jar",
     "sha1": "09b54af7dfb6d55b0565243aedd9bed7e800fd25",
     "size": 266747,
-    "_mod": "Reese's Sodium Options"
+    "_mod": "Reese's Sodium Options",
+    "disabled": true
   },
   {
     "path": "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
