@@ -70,10 +70,10 @@
     "_mod": "Athena"
   },
   {
-    "path": "mods/BadOptimizations-2.4.1-1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar",
-    "sha1": "1461d8e46391efd32a3085150e86094c9f6f5c9d",
-    "size": 283566,
+    "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+    "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257",
+    "size": 122050,
     "_mod": "BadOptimizations"
   },
   {
@@ -217,10 +217,10 @@
     "_mod": "compactgearbox-1.0.2"
   },
   {
-    "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
-    "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/FaNppCJJ/Controlling-neoforge-1.21.1-19.0.5.jar",
-    "sha1": "8a34424fc1428778be2fdbfa4da67b21b70bcbfe",
-    "size": 77555,
+    "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+    "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+    "sha1": "64b06920d5af018ae39f95fb32543e25f620e093",
+    "size": 77540,
     "_mod": "Controlling"
   },
   {
@@ -343,10 +343,10 @@
     "_mod": "Create: Circuit Board"
   },
   {
-    "path": "mods/create-enchantment-industry-2.4.2.jar",
-    "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/qUpvzZ83/create-enchantment-industry-2.4.2.jar",
-    "sha1": "4ad5c181c805a548e15892500b07c0c0f88f0734",
-    "size": 1283517,
+    "path": "mods/create-enchantment-industry-2.5.4b.jar",
+    "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar",
+    "sha1": "48be078caf6be2b3e43787418625618dc39b7ae1",
+    "size": 1607432,
     "_mod": "Create: Enchantment Industry"
   },
   {
@@ -420,10 +420,10 @@
     "_mod": "Create: Dragons Plus"
   },
   {
-    "path": "mods/CreateLazyTick-2.7.33-6.0.10-neoforge-1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/CsnU8RQG/CreateLazyTick-2.7.33-6.0.10-neoforge-1.21.1.jar",
-    "sha1": "ec39746f7bf8bc8f19237c319783ff0fdca2e77e",
-    "size": 498553,
+    "path": "mods/CreateLazyTick-2.7.34-6.0.10-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/g81C1Qjg/CreateLazyTick-2.7.34-6.0.10-neoforge-1.21.1.jar",
+    "sha1": "e43e7f66d9180a760291249afd38bd44112a0595",
+    "size": 500882,
     "_mod": "Create: LazyTick"
   },
   {
@@ -448,10 +448,10 @@
     "_mod": "Create Propulsion: Simulated"
   },
   {
-    "path": "mods/createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar",
-    "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/rlsRwxq3/createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar",
-    "sha1": "bf0ff70b421fb6fdb899f21e8e2899bbc9bd5e33",
-    "size": 4680276,
+    "path": "mods/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/yutkbx5l/createrailwaysnavigator-0.10.1-beta%2Bmc1.21.1-neoforge.jar",
+    "sha1": "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5",
+    "size": 4677603,
     "_mod": "Create Railways Navigator"
   },
   {
@@ -476,10 +476,10 @@
     "_mod": "Cuffed Ported"
   },
   {
-    "path": "mods/curios-neoforge-9.6.0+1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/KJsZIQrT/curios-neoforge-9.6.0%2B1.21.1.jar",
-    "sha1": "110fa48c45be8d8421bf2e0bd706f11ec47cc7f8",
-    "size": 411707,
+    "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+    "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+    "size": 411934,
     "_mod": "Curios API"
   },
   {
@@ -490,10 +490,10 @@
     "_mod": "Default Options"
   },
   {
-    "path": "mods/deployer-0.1.3.jar",
-    "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/ltYnbVvP/deployer-0.1.3.jar",
-    "sha1": "e3a39672f10f2d141ef87e69fd1615042c4985d3",
-    "size": 2022337,
+    "path": "mods/deployer-1.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/zEyRxvp1/deployer-1.0.1.jar",
+    "sha1": "92357b8dd0eda46aa6005f21414818ee61dac24e",
+    "size": 2072945,
     "_mod": "Create: Deployer API"
   },
   {
@@ -525,10 +525,10 @@
     "_mod": "Create: Dreams & Desires"
   },
   {
-    "path": "mods/dragonlib-3.0.29+mc1.21.1-neoforge.jar",
-    "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/y30Bx41r/dragonlib-3.0.29%2Bmc1.21.1-neoforge.jar",
-    "sha1": "ca7227b30334cb50117efe5cf76a01772e053eed",
-    "size": 2117194,
+    "path": "mods/dragonlib-3.1.0-beta.1+mc1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/ZkzwhGm8/dragonlib-3.1.0-beta.1%2Bmc1.21.1-neoforge.jar",
+    "sha1": "7d8c585b423c945cb9c44e57b3933778bb31a468",
+    "size": 2942558,
     "_mod": "DragonLib"
   },
   {
@@ -595,10 +595,10 @@
     "_mod": "Exposure"
   },
   {
-    "path": "mods/extra_gauges-2.1.3.jar",
-    "url": "https://cdn.modrinth.com/data/6YJgomwt/versions/xtIBXji9/extra_gauges-2.1.3.jar",
-    "sha1": "c82761ebd4459869fd8eacf7da9ca2c3aa1e54f8",
-    "size": 1064396,
+    "path": "mods/extra_gauges-2.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/6YJgomwt/versions/nfiXMLiA/extra_gauges-2.2.0.jar",
+    "sha1": "fe16fe8793ddb74de259d554fa357bf5b3eb39bd",
+    "size": 1086230,
     "_mod": "Create: Extra Gauges"
   },
   {
@@ -707,10 +707,10 @@
     "_mod": "Fzzy Config"
   },
   {
-    "path": "mods/geckolib-neoforge-1.21.1-4.9.4.jar",
-    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/nxAPSFAR/geckolib-neoforge-1.21.1-4.9.4.jar",
-    "sha1": "75a73fab57b6bdc667a0d645922c2c5d6b9b77df",
-    "size": 639063,
+    "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/fTQxFFMT/geckolib-neoforge-1.21.1-4.9.5.jar",
+    "sha1": "2fb214ad87ef129d260232f6786716b85e438d58",
+    "size": 638963,
     "_mod": "Geckolib"
   },
   {
@@ -756,10 +756,10 @@
     "_mod": "Jade 🔍"
   },
   {
-    "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
-    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar",
-    "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
-    "size": 2375741,
+    "path": "mods/jei-1.21.1-neoforge-19.76.1.483.jar",
+    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/bePda9En/jei-1.21.1-neoforge-19.76.1.483.jar",
+    "sha1": "ae62f3498c9cd45cc220201cb9c670d72a2398a0",
+    "size": 7103915,
     "_mod": "Just Enough Items (JEI)"
   },
   {
@@ -819,10 +819,10 @@
     "_mod": "LambDynamicLights - Dynamic Lights"
   },
   {
-    "path": "mods/ldlib2-neoforge-1.21.1-2.2.47-all.jar",
-    "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/vZJqd9VN/ldlib2-neoforge-1.21.1-2.2.47-all.jar",
-    "sha1": "7f5ce8dcf8a6ee9aaf84db2205b8afbaa3bf5d42",
-    "size": 8150838,
+    "path": "mods/ldlib2-neoforge-1.21.1-2.2.48-all.jar",
+    "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/3BaeQvDB/ldlib2-neoforge-1.21.1-2.2.48-all.jar",
+    "sha1": "1996ca1f77bd9cf379972316e421067217c6ffa4",
+    "size": 8186676,
     "_mod": "LDLib"
   },
   {
@@ -847,10 +847,10 @@
     "_mod": "Lithostitched"
   },
   {
-    "path": "mods/loconautics-0.1.3BETA.jar",
-    "url": "https://cdn.modrinth.com/data/VeDZqxHa/versions/dEi5A4wM/loconautics-0.1.3BETA.jar",
-    "sha1": "c37063f3002e85d1a65d35705f123e7df1e9c5af",
-    "size": 4614886,
+    "path": "mods/loconautics-0.1.4BETA.jar",
+    "url": "https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar",
+    "sha1": "d79a687e210fa889a62d5b282ad4e48604d9732d",
+    "size": 5282590,
     "_mod": "Create: Loconautics"
   },
   {
@@ -882,10 +882,10 @@
     "_mod": "MezzConfig"
   },
   {
-    "path": "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ZDZENbHH/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar",
-    "sha1": "52c008540c7dc2cc451f7e939a885d7462c9ae72",
-    "size": 614138,
+    "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+    "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+    "size": 643128,
     "_mod": "ModernFix"
   },
   {
@@ -931,10 +931,10 @@
     "_mod": "ObsidianUI"
   },
   {
-    "path": "mods/offroadstepup-0.5.jar",
-    "url": "https://cdn.modrinth.com/data/SFV6RPwE/versions/1xu3aQWh/offroadstepup-0.5.jar",
-    "sha1": "a468ae166a6fa3ce2571102dc39bcd181110468f",
-    "size": 319136,
+    "path": "mods/offroadstepup-0.5.1.jar",
+    "url": "https://cdn.modrinth.com/data/SFV6RPwE/versions/aaIULYZb/offroadstepup-0.5.1.jar",
+    "sha1": "7c1933962a57de032010a437ec76dfd565901541",
+    "size": 347149,
     "_mod": "Create Offroad: Narrow Roads"
   },
   {
@@ -945,17 +945,17 @@
     "_mod": "Particular ✨ Reforged"
   },
   {
-    "path": "mods/petrolpark-1.21.1-1.5.13.jar",
-    "url": "https://cdn.modrinth.com/data/ik2WZkTZ/versions/FhjTY6oq/petrolpark-1.21.1-1.5.13.jar",
-    "sha1": "02af0bf47b66c18823c6e2403cdf8f8382384d43",
-    "size": 7090139,
+    "path": "mods/petrolpark-1.21.1-1.5.14.jar",
+    "url": "https://cdn.modrinth.com/data/ik2WZkTZ/versions/lRQX0OLg/petrolpark-1.21.1-1.5.14.jar",
+    "sha1": "c7374fcd9cc064d9288f6957d1a04ec90a8d3967",
+    "size": 7105841,
     "_mod": "Petrolpark's Library"
   },
   {
-    "path": "mods/petrolsparts-1.21.1-1.3.7.jar",
-    "url": "https://cdn.modrinth.com/data/AN0CZD9P/versions/2WrLbZW1/petrolsparts-1.21.1-1.3.7.jar",
-    "sha1": "a88defc3930bae47d1036716aa4f43c8939a77b9",
-    "size": 1007912,
+    "path": "mods/petrolsparts-1.21.1-1.3.8.jar",
+    "url": "https://cdn.modrinth.com/data/AN0CZD9P/versions/SDyiqlIO/petrolsparts-1.21.1-1.3.8.jar",
+    "sha1": "1d2792c0c687792a836c01308c090a27d30575e7",
+    "size": 1031192,
     "_mod": "Petrol's Parts"
   },
   {
@@ -973,10 +973,10 @@
     "_mod": "Placebo"
   },
   {
-    "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar",
-    "sha1": "84f8c539fa326dc723ae62b7a6916d6b01982d07",
-    "size": 174972,
+    "path": "mods/polymorph-neoforge-1.2.0+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/9yWvrF5o/polymorph-neoforge-1.2.0%2B1.21.1.jar",
+    "sha1": "fa6c5fa8a21229c85d564b47c73df7160b3bd4df",
+    "size": 172671,
     "_mod": "Polymorph"
   },
   {
@@ -994,17 +994,17 @@
     "_mod": "Prickle"
   },
   {
-    "path": "mods/Quark-4.1-488.jar",
-    "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/pMjjsBGF/Quark-4.1-488.jar",
-    "sha1": "db882304edf822719b6f582b30a25c04b7f94889",
-    "size": 15614268,
+    "path": "mods/Quark-4.1-489.jar",
+    "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/PVhkl2hW/Quark-4.1-489.jar",
+    "sha1": "c23224423393312f5feaa25e8cd869fbb44b2f77",
+    "size": 13836984,
     "_mod": "Quark"
   },
   {
-    "path": "mods/railways-0.2.1+neoforge-mc1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/HOPX5oro/railways-0.2.1%2Bneoforge-mc1.21.1.jar",
-    "sha1": "f2d71927ef504b597a6c992d02118c1e6ee6e369",
-    "size": 12118736,
+    "path": "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2%2Bneoforge-mc1.21.1.jar",
+    "sha1": "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4",
+    "size": 18728584,
     "_mod": "Steam 'n' Rails Neoforge"
   },
   {
@@ -1015,10 +1015,10 @@
     "_mod": "Exposure: Film Recepies"
   },
   {
-    "path": "mods/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6%2Bmc1.21.1.jar",
-    "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
-    "size": 266738,
+    "path": "mods/reeses-sodium-options-neoforge-2.2.7-beta.1+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/x1qZNOsZ/reeses-sodium-options-neoforge-2.2.7-beta.1%2Bmc1.21.1.jar",
+    "sha1": "09b54af7dfb6d55b0565243aedd9bed7e800fd25",
+    "size": 266747,
     "_mod": "Reese's Sodium Options"
   },
   {
@@ -1064,6 +1064,13 @@
     "_mod": "Rustic Delight"
   },
   {
+    "path": "mods/Sable_Cleanup_0.4.0.jar",
+    "url": "https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQAww/Sable_Cleanup_0.4.0.jar",
+    "sha1": "2e802b97d1086526976a1e3efeb07bd1ff3d9b20",
+    "size": 1085529,
+    "_mod": "Sable CleanUp"
+  },
+  {
     "path": "mods/sable_createaddition_compat-0.1.13.jar",
     "url": "https://cdn.modrinth.com/data/5njdnAZ8/versions/x7OaOLDX/sable_createaddition_compat-0.1.13.jar",
     "sha1": "560ad8f9818f03abdbd42f18a2a27102a3de7e79",
@@ -1083,13 +1090,6 @@
     "sha1": "4f33a1ce8f4c241afe0963d7c96e2d612cc62ee1",
     "size": 1607474,
     "_mod": "Sable Photomancy"
-  },
-  {
-    "path": "mods/sablecleanup-0.3.0.jar",
-    "url": "https://cdn.modrinth.com/data/wVnz7KNf/versions/uRRVItgd/sablecleanup-0.3.0.jar",
-    "sha1": "b6321c5c969e18a528b00fe51dec72d77b528681",
-    "size": 168719,
-    "_mod": "Sable CleanUp"
   },
   {
     "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -1141,10 +1141,10 @@
     "_mod": "Create Slice & Dice"
   },
   {
-    "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
-    "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
-    "size": 1292934,
+    "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/sDssEy9Z/sodium-neoforge-0.8.14-beta.3%2Bmc1.21.1.jar",
+    "sha1": "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb",
+    "size": 1298413,
     "_mod": "Sodium"
   },
   {
@@ -1232,10 +1232,10 @@
     "_mod": "Sable Touys"
   },
   {
-    "path": "mods/tracks_plus-1.0.5.jar",
-    "url": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/cju2ayQC/tracks_plus-1.0.5.jar",
-    "sha1": "87f72a49f53d7cf4202a11e4fc68f9bd18ab2c38",
-    "size": 610174,
+    "path": "mods/tracks_plus-1.0.6b7.jar",
+    "url": "https://cdn.modrinth.com/data/E8eHF2Yl/versions/qUDRhHla/tracks_plus-1.0.6b7.jar",
+    "sha1": "a1df1c19211ce8288e241dc8c3f9167694b20a8f",
+    "size": 613537,
     "_mod": "Create: Tracks+"
   },
   {
@@ -1253,17 +1253,17 @@
     "_mod": "Veil"
   },
   {
-    "path": "mods/vista-1.21.1-5.6.10-neoforge.jar",
-    "url": "https://cdn.modrinth.com/data/zuARv1N7/versions/zUyQJTfl/vista-1.21.1-5.6.10-neoforge.jar",
-    "sha1": "a2f00fcf8a7eb8568540f1f8ca1bc3393b3e7917",
-    "size": 5888830,
+    "path": "mods/vista-1.21.1-5.6.12-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/zuARv1N7/versions/SSm9iQek/vista-1.21.1-5.6.12-neoforge.jar",
+    "sha1": "b85906b03c8a35e0e1ddf2410b0bd40176354117",
+    "size": 5889963,
     "_mod": "vista"
   },
   {
-    "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
-    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
-    "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
-    "size": 4918442,
+    "path": "mods/voicechat-neoforge-1.21.1-2.6.27.jar",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar",
+    "sha1": "8aded3a22614a8e1641973623e7817dccea513fa",
+    "size": 4936802,
     "_mod": "Simple Voice Chat"
   },
   {
@@ -1281,10 +1281,10 @@
     "_mod": "WATERMEDIA: Binaries"
   },
   {
-    "path": "mods/watermedia-3.0.2.jar",
-    "url": "https://cdn.modrinth.com/data/G922NeHS/versions/ALN6z4Xm/watermedia-3.0.2.jar",
-    "sha1": "e3da77caf5aec816cefc827683e3edcabda9d2aa",
-    "size": 3390417,
+    "path": "mods/watermedia-3.0.3.jar",
+    "url": "https://cdn.modrinth.com/data/G922NeHS/versions/qvK4FaDU/watermedia-3.0.3.jar",
+    "sha1": "42c9c56024d7e30897e20336798a0f6f756df366",
+    "size": 3455157,
     "_mod": "WATERMeDIA: Multimedia API"
   },
   {
@@ -1295,10 +1295,10 @@
     "_mod": "YetAnotherConfigLib (YACL)"
   },
   {
-    "path": "mods/Zeta-1.1-40.jar",
-    "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/9GjNW2Gf/Zeta-1.1-40.jar",
-    "sha1": "72f6efe421cfc0547c774ae8241d727b7d996754",
-    "size": 763725,
+    "path": "mods/Zeta-1.1-41.jar",
+    "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+    "sha1": "494fda38fd83341e5b72d026e79218e61c2d9212",
+    "size": 763764,
     "_mod": "Zeta"
   },
   {
