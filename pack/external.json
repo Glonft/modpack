@@ -1142,10 +1142,10 @@
     "_mod": "Create Slice & Dice"
   },
   {
-    "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/sDssEy9Z/sodium-neoforge-0.8.14-beta.3%2Bmc1.21.1.jar",
-    "sha1": "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb",
-    "size": 1298413,
+    "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+    "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+    "size": 1292934,
     "_mod": "Sodium"
   },
   {
