@@ -31,6 +31,10 @@
     "theme": "violet",
     "themeName": "Fiolet",
     "icon": "site/launcher/icon-6f29c503de7c.png",
+    "tiles": {
+      "opacity": 50,
+      "blur": true
+    },
     "appName": "SteamLine SMP",
     "background": {
       "file": "site/launcher/bg-b73583c0bd96.png",
