@@ -140,11 +140,23 @@
     "_mod": "Concurrent Chunk Management Engine (NeoForge)"
   },
   {
-    "path": "mods/cablecars-1.1.1.jar",
-    "own": "own/mods/cablecars-1.1.1.jar",
-    "sha1": "6f53c8b1c857a96fee8639f32e47004f7566ac22",
-    "size": 1891235,
-    "_mod": "cablecars-1.1.1"
+    "path": "mods/cablecars-1.1.2.jar",
+    "url": "https://edge.forgecdn.net/files/9849/211/cablecars-1.1.2.jar",
+    "sha1": "ccc90e055f457b93a8ca9213169a3c799d07e0a7",
+    "size": 2120554,
+    "_mod": "Create: Cablecars",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1691619",
+    "_vid": "9849211",
+    "_id": "cablecars",
+    "_ver": "1.1.2",
+    "_desc": "Build functional cableways, stations and gondolas powered by Create Aeronautics.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2183/599/256/256/639296719016614201.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-cablecars",
+    "_loaders": [
+      "neoforge"
+    ]
   },
   {
     "path": "mods/cc-tweaked-1.21.1-forge-1.122.0.jar",
