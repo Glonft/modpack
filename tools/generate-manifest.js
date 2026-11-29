@@ -136,6 +136,7 @@ function copyDir(src, dest) {
 
   for (const e of readJson(path.join(packDir, 'external.json'), [])) {
     if (e.disabled) continue; // wyłączony – graczom nie wysyłamy
+    if (e.side === 'server') continue; // mod tylko dla serwera (oznaczony w panelu) – graczom niepotrzebny
     checkPath(e.path, 'external.json');
     if (e.own) {
       // własny mod wgrany przez panel: plik leży w repo (own/...), publikujemy go na stronie
