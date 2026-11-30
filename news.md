@@ -7,4 +7,5 @@ Pokazuje się 15 najnowszych sekcji.
 -->
 
 ## 28.11.2026 – test
+![](site/news/news-b1238d794e30.webp)
 a se tak sprawdzam a co
