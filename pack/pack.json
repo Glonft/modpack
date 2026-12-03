@@ -1,8 +1,8 @@
 {
   "server": {
     "name": "SteamLine SMP",
-    "host": "pl20.icehost.pl",
-    "port": 50094
+    "host": "83.168.94.243",
+    "port": 30003
   },
   "minecraft": "1.21.1",
   "loader": {
