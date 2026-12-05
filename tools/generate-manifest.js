@@ -279,6 +279,19 @@ function copyDir(src, dest) {
       if (!/^site\/launcher\/icon-[0-9a-f]{12}\.png$/.test(a.icon)) fail('pack.json: appearance.icon musi być PNG w site/launcher/');
       out.icon = siteImage(a.icon, 'ikony');
     }
+    // motywy serwera do wyboru w launcherze (kolory + opcjonalne tło ze strony) i ukryte wbudowane motywy
+    if (Array.isArray(a.themes) && a.themes.length) {
+      out.themes = a.themes.slice(0, 20).filter((t) => t && /^[a-z0-9-]{1,24}$/.test(t.id || '') && ['bg', 'card', 'accent', 'second'].every((k) => HEX.test((t.colors || {})[k] || ''))).map((t) => {
+        const o = { id: t.id, name: String(t.name || 'Motyw').slice(0, 30), colors: { bg: t.colors.bg, card: t.colors.card, accent: t.colors.accent, second: t.colors.second },
+          dim: Math.min(80, Math.max(0, Number(t.dim) || 0)), blur: Math.min(20, Math.max(0, Number(t.blur) || 0)) };
+        if (t.image) {
+          if (!/^site\/launcher\/bg-[0-9a-f]{12}\.(jpe?g|png|webp)$/i.test(t.image)) fail(`pack.json: tło motywu „${t.name}” musi leżeć w site/launcher/`);
+          o.image = siteImage(t.image, `tła motywu „${t.name}”`);
+        }
+        return o;
+      });
+    }
+    if (Array.isArray(a.hiddenThemes) && a.hiddenThemes.length) out.hiddenThemes = a.hiddenThemes.filter((k) => /^[a-z0-9-]{1,24}$/.test(k)).slice(0, 30);
     if (a.tiles && typeof a.tiles === 'object') out.tiles = { opacity: Math.max(0, Math.min(90, Math.round(Number(a.tiles.opacity) || 0))), blur: !!a.tiles.blur };
     if (typeof a.appName === 'string' && a.appName.trim()) out.appName = a.appName.replace(/[^\p{L}\p{N} ._'!-]/gu, '').trim().slice(0, 40);
     const l = a.layout || {};
