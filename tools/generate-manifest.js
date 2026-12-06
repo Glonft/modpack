@@ -304,7 +304,7 @@ function copyDir(src, dest) {
       // pasek boczny: kolejność górnych ikon i ikony ukryte (Start i Ustawienia są zawsze)
       railOrder: (Array.isArray(l.railOrder) ? l.railOrder : []).filter((k, i, arr) => ['players', 'news', 'addons', 'changelog', 'mymods'].includes(k) && arr.indexOf(k) === i),
       railHidden: (Array.isArray(l.railHidden) ? l.railHidden : []).filter((k, i, arr) => ['players', 'news', 'addons', 'changelog', 'mymods', 'discord'].includes(k) && arr.indexOf(k) === i),
-      discord: ['card', 'rail', 'both'].includes(l.discord) ? l.discord : undefined,
+      discord: ['card', 'rail', 'top', 'both'].includes(l.discord) ? l.discord : undefined,
     };
     manifest.appearance = out;
   }
