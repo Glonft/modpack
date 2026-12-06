@@ -47,7 +47,7 @@
       "modsFirst": false,
       "modsHidden": true,
       "discordCard": true,
-      "discord": "card",
+      "discord": "top",
       "railOrder": [
         "mymods",
         "addons",
@@ -56,8 +56,7 @@
         "changelog"
       ],
       "railHidden": [
-        "addons",
-        "discord"
+        "addons"
       ]
     }
   }
