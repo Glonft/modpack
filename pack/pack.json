@@ -56,7 +56,8 @@
         "changelog"
       ],
       "railHidden": [
-        "addons"
+        "addons",
+        "news"
       ]
     }
   }
