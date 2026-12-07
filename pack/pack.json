@@ -23,13 +23,13 @@
   },
   "appearance": {
     "colors": {
-      "bg": "#0c1220",
-      "card": "#141c2e",
-      "accent": "#4fb3ff",
-      "second": "#7ee0c3"
+      "bg": "#140f26",
+      "card": "#1e1738",
+      "accent": "#ffb03d",
+      "second": "#c08bff"
     },
-    "theme": "ocean",
-    "themeName": "Ocean",
+    "theme": "sunset",
+    "themeName": "Zachód słońca",
     "icon": "site/launcher/icon-6f29c503de7c.png",
     "tiles": {
       "opacity": 40,
@@ -37,7 +37,7 @@
     },
     "appName": "SteamLine",
     "background": {
-      "file": "site/launcher/bg-8402091fcb9b.webp",
+      "file": "site/launcher/bg-ca9d08c2464d.webp",
       "dim": 40,
       "blur": 0
     },
