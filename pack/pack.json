@@ -23,10 +23,10 @@
   },
   "appearance": {
     "colors": {
-      "bg": "#1c1410",
-      "card": "#000000",
-      "accent": "#d4a24c",
-      "second": "#b8602e"
+      "bg": "#110f15",
+      "card": "#1a171f",
+      "accent": "#ffae1a",
+      "second": "#ffa78a"
     },
     "theme": "custom",
     "themeName": "własne",
