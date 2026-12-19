@@ -651,7 +651,7 @@
     "sha1": "2461e8df65eb46810ed15ca0771e8fcdaa28edef",
     "size": 24162,
     "_mod": "Corpse x Curios API Compat",
-    "side": "server",
+    "side": "both",
     "_src": "modrinth",
     "_pid": "pJGcKPh1",
     "_vid": "hTWoiitP",
