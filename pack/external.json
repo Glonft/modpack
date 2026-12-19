@@ -1,1 +1,3563 @@
-[]
+[
+  {
+    "path": "mods/1.21.1-Roll-Delight-1.3.0-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/LBa22RMa/versions/DvPAwojw/%5B1.21.1%5D%20Roll%20Delight-1.3.0-neoforge.jar",
+    "sha1": "8d24a2ef6d83f2fc3c456e41495bd83584c06390",
+    "size": 143358,
+    "_mod": "Roll Delight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "LBa22RMa",
+    "_vid": "DvPAwojw",
+    "_id": "roll_delight",
+    "_ver": "1.3.0",
+    "_desc": "An add-on that adds more sushi items to farmer's delight!",
+    "_icon": "https://cdn.modrinth.com/data/LBa22RMa/b4a446edeb2606e1561b2bd3c08c830f76b30bae_96.webp",
+    "_page": "https://modrinth.com/mod/roll-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/addictives-4.0.7-neoforge.jar",
+    "url": "https://edge.forgecdn.net/files/9958/751/addictives-4.0.7-neoforge.jar",
+    "sha1": "2956c45aaa0428038433ec5445c71728f621da79",
+    "size": 1088685,
+    "_mod": "Create: Addictives",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1474436",
+    "_vid": "9958751",
+    "_id": "addictives",
+    "_ver": "4.0.7",
+    "_desc": "Create: Addictives adds fully interactive drugs ",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1997/473/256/256/639228906748319229.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-addictives",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/addictivespatch-1.0.0.jar",
+    "own": "own/mods/addictivespatch-1.0.0.jar",
+    "sha1": "08b5d452e737c41bddbc984e2d47b22945aa0209",
+    "size": 8423,
+    "_mod": "Create: Addictives - PATCH",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1631064",
+    "_vid": "8536769",
+    "_id": "addictivespatch",
+    "_ver": "1.0.0",
+    "_desc": "Fixes a compatibility issue between other mods that interfere with villager trades and Create: Addictives.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1951/590/256/256/639209609123432031.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-addictives-patch",
+    "_loaders": [
+      "neoforge"
+    ],
+    "_blocked": true
+  },
+  {
+    "path": "mods/aero_cam_sync-1.4.0.jar",
+    "url": "https://cdn.modrinth.com/data/ZGxtWu73/versions/UbgVQ0qd/aero_cam_sync-1.4.0.jar",
+    "sha1": "d2abb5fee04cfc0b71aace1cba9fd426e49babf4",
+    "size": 912604,
+    "_mod": "Aeronautics Camera Sync",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "ZGxtWu73",
+    "_vid": "UbgVQ0qd",
+    "_id": "aero_cam_sync",
+    "_ver": "1.4.0",
+    "_desc": "Adds a dynamic camera tilt for the contraption from the Create Aeronautics mod",
+    "_icon": "https://cdn.modrinth.com/data/ZGxtWu73/25b377c4995c7b6c1007c05b2135a55c90db453e_96.webp",
+    "_page": "https://modrinth.com/mod/aero_cam_sync",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/aeroworks-1.5.0.jar",
+    "url": "https://edge.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar",
+    "sha1": "a14ff1c30f3c824b36ee6e2e711a47fd537a5c5f",
+    "size": 790152,
+    "_mod": "Create: Aeroworks",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1522473",
+    "_vid": "8743051",
+    "_id": "aeroworks",
+    "_ver": "1.5.0",
+    "_desc": "A collection of addons for Create Aeronautics with blocks such as the gyroscope, joystick, and more!",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1774/605/256/256/639127090492821570.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-aeroworks",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/almostunified-neoforge-1.21.1-1.4.2.jar",
+    "url": "https://cdn.modrinth.com/data/sdaSaQEz/versions/e8iYxxI3/almostunified-neoforge-1.21.1-1.4.2.jar",
+    "sha1": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3",
+    "size": 295093,
+    "_mod": "Almost Unified",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "sdaSaQEz",
+    "_vid": "e8iYxxI3",
+    "_id": "almostunified",
+    "_ver": "1.21.1-1.4.2+neoforge",
+    "_desc": "Unify all resources.",
+    "_icon": "https://cdn.modrinth.com/data/sdaSaQEz/icon.png",
+    "_page": "https://modrinth.com/mod/almostunified",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/animal_pen-neoforge-1.21-2.5.2.jar",
+    "url": "https://cdn.modrinth.com/data/K5CAV4wi/versions/JAemvg6W/animal_pen-neoforge-1.21-2.5.2.jar",
+    "sha1": "58facb9f45013b43d0b2f22cc5034afd0833879c",
+    "size": 722201,
+    "_mod": "Animal Pens",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "K5CAV4wi",
+    "_vid": "JAemvg6W",
+    "_id": "animal_pen",
+    "_ver": "2.5.2-1.21+NeoForge",
+    "_desc": "Reduce lag and keep your animals neatly stored while maintaining full interactivity!",
+    "_icon": "https://cdn.modrinth.com/data/K5CAV4wi/e99e9c12231e65cb5403766aae1f9b16eb076c1e_96.webp",
+    "_page": "https://modrinth.com/mod/animalpens",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+    "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+    "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+    "size": 75804,
+    "_mod": "AppleSkin",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "EsAfCjCV",
+    "_vid": "uAKA6Laj",
+    "_id": "appleskin",
+    "_ver": "3.0.9+mc1.21",
+    "_desc": "Food/hunger-related HUD improvements",
+    "_icon": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
+    "_page": "https://modrinth.com/mod/appleskin",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/architectury-13.0.12-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+    "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+    "size": 584731,
+    "_mod": "Architectury API",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "lhGA9TYQ",
+    "_vid": "xGfBrBzj",
+    "_id": "architectury",
+    "_ver": "13.0.12+neoforge",
+    "_desc": "An intermediary api aimed to ease developing multiplatform mods.",
+    "_icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "_page": "https://modrinth.com/mod/architectury-api",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/athena-neoforge-1.21.1-4.0.6.jar",
+    "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/dJgL278E/athena-neoforge-1.21.1-4.0.6.jar",
+    "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b",
+    "size": 99944,
+    "_mod": "Athena",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "b1ZV3DIJ",
+    "_vid": "dJgL278E",
+    "_id": "athena",
+    "_ver": "4.0.6",
+    "_desc": "A crossplatform (Forge/Fabric) solution to connected block textures for 1.19.4+",
+    "_icon": "https://cdn.modrinth.com/data/b1ZV3DIJ/3dec7dd828894a4c5c6d98eaf960e9a418647b55_96.webp",
+    "_page": "https://modrinth.com/mod/athena-ctm",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+    "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257",
+    "size": 122050,
+    "_mod": "BadOptimizations",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "g96Z4WVZ",
+    "_vid": "vMfAKInY",
+    "_id": "badoptimizations",
+    "_ver": "3.0.1",
+    "_desc": "Optimization mod that focuses on things other than rendering",
+    "_page": "https://modrinth.com/mod/badoptimizations",
+    "_loaders": [
+      "fabric",
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/baguettelib-1.21.1-NeoForge-2.0.7.jar",
+    "own": "own/mods/baguettelib-1.21.1-NeoForge-2.0.7.jar",
+    "sha1": "3f4d8f7548a71a93ac60feefad0722d92a42d4bd",
+    "size": 85738,
+    "_mod": "BaguetteLib",
+    "side": "both",
+    "_src": "manual",
+    "_id": "baguettelib",
+    "_ver": "2.0.7",
+    "_desc": "A library mod about adding more events into the modding API (and more stuff)",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+    "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+    "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+    "size": 786009,
+    "_mod": "Balm",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "MBAkmtvl",
+    "_vid": "b9HO7oBA",
+    "_id": "balm",
+    "_ver": "21.0.68+neoforge-1.21.1",
+    "_desc": "Abstraction Layer for Multi-Loader Mods",
+    "_icon": "https://cdn.modrinth.com/data/MBAkmtvl/285b7bcfd6e525c043e640b08f3efc0cde90f7dd_96.webp",
+    "_page": "https://modrinth.com/mod/balm",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/barbequesdelight-1.3.0.jar",
+    "url": "https://edge.forgecdn.net/files/8004/721/barbequesdelight-1.3.0.jar",
+    "sha1": "b69ee6fdd97d0d01eb0a6e9996912457226da909",
+    "size": 847092,
+    "_mod": "Barbeque's Delight [Forge/NeoForge]",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1007788",
+    "_vid": "8004721",
+    "_id": "barbequesdelight",
+    "_ver": "1.3.0",
+    "_desc": "Grill skewers in minecraft, with several kinds of seasoning to make them taste better!",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/985/167/256/256/638494532120088339.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/barbeques-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/bellsandwhistles-0.4.7-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/gJ5afkVv/versions/w0mifib8/bellsandwhistles-0.4.7-1.21.1.jar",
+    "sha1": "85944080f8bd47dad64a8193a70662cd9ddbb200",
+    "size": 193619,
+    "_mod": "Create: Bells & Whistles",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "gJ5afkVv",
+    "_vid": "w0mifib8",
+    "_id": "bellsandwhistles",
+    "_ver": "v0.4.7-1.21.1",
+    "_desc": "Additions and adornments for the modern Create engineer. Available for both Fabric & Forge!",
+    "_icon": "https://cdn.modrinth.com/data/gJ5afkVv/56ec1e3caca241855a19b65ad391aa20a79259f5_96.webp",
+    "_page": "https://modrinth.com/mod/bellsandwhistles",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
+    "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
+    "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
+    "size": 37653,
+    "_mod": "Better Advanced Tooltips",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "iHLDc0eo",
+    "_vid": "uPFbnD32",
+    "_id": "betteradvancedtooltips",
+    "_ver": "2101.1.0-build.5",
+    "_desc": "Adds tag, component and other tooltips to items in F3+H mode",
+    "_icon": "https://cdn.modrinth.com/data/iHLDc0eo/c9d197ad33e03f6aea3bcb566f885f24193141a0_96.webp",
+    "_page": "https://modrinth.com/mod/better-advanced-tooltips",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/better-clouds-1.13.11+1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/5srFLIaK/versions/UvRCtZxT/better-clouds-1.13.11%2B1.21.1-neoforge.jar",
+    "sha1": "949fa76046ac2303c05f9fdcda782eb22e4d3683",
+    "size": 817079,
+    "_mod": "Better Clouds",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "5srFLIaK",
+    "_vid": "UvRCtZxT",
+    "_id": "betterclouds",
+    "_ver": "1.13.11+1.21.1-neoforge-release",
+    "_desc": "Beautiful clouds in touch with the vanilla style",
+    "_icon": "https://cdn.modrinth.com/data/5srFLIaK/68edb3cf18c96196450b84f467e7870f29a29554_96.webp",
+    "_page": "https://modrinth.com/mod/better-clouds",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/1sdJl7J1/bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
+    "size": 328813,
+    "_mod": "Bookshelf",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "uy4Cnpcm",
+    "_vid": "1sdJl7J1",
+    "_id": "bookshelf",
+    "_ver": "21.1.81",
+    "_desc": "An open source library for other mods!",
+    "_icon": "https://cdn.modrinth.com/data/uy4Cnpcm/002e73d916fb63c9c85e212ac47fde4ef9c4a65f.png",
+    "_page": "https://modrinth.com/mod/bookshelf-lib",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/butchercraft-2.6.5.jar",
+    "url": "https://cdn.modrinth.com/data/MT2Xm0ih/versions/zv719GLo/butchercraft-2.6.5.jar",
+    "sha1": "6e58dfdf94c997ba288dd12460d2746852147eba",
+    "size": 1981194,
+    "_mod": "Butchercraft",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "MT2Xm0ih",
+    "_vid": "zv719GLo",
+    "_id": "butchercraft",
+    "_ver": "2.6.5",
+    "_desc": "Killing an animal nets barely a few bits, maybe some meat and a few leathers, and then the rest just disappears. Such a waste!",
+    "_icon": "https://cdn.modrinth.com/data/MT2Xm0ih/96025fa4f3d96563eb037f6dd5481dc3c2c67636.png",
+    "_page": "https://modrinth.com/mod/butchercraft",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+    "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+    "sha1": "469497c209e77742a85020845a361851f14d99e2",
+    "size": 3717706,
+    "_mod": "Concurrent Chunk Management Engine (NeoForge)",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "COlSi5iR",
+    "_vid": "VACgDPOc",
+    "_id": "c2me",
+    "_ver": "0.4.0-alpha.0.124+1.21.1",
+    "_desc": "A mod designed to improve the chunk performance of Minecraft.",
+    "_icon": "https://cdn.modrinth.com/data/COlSi5iR/3c2ce471054466712a44c8758a03e03bb868f93b_96.webp",
+    "_page": "https://modrinth.com/mod/c2me-neoforge",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/cablecars-1.1.2.jar",
+    "url": "https://edge.forgecdn.net/files/9849/211/cablecars-1.1.2.jar",
+    "sha1": "ccc90e055f457b93a8ca9213169a3c799d07e0a7",
+    "size": 2120554,
+    "_mod": "Create: Cablecars",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1691619",
+    "_vid": "9849211",
+    "_id": "cablecars",
+    "_ver": "1.1.2",
+    "_desc": "Build functional cableways, stations and gondolas powered by Create Aeronautics.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2183/599/256/256/639296719016614201.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-cablecars",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/cc-tweaked-1.21.1-forge-1.122.0.jar",
+    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar",
+    "sha1": "19fcf36b45d5927c8e5785bbf08c8a58fac4ee6a",
+    "size": 3220921,
+    "_mod": "CC: Tweaked",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "gu7yAYhd",
+    "_vid": "2jhB1Ii4",
+    "_id": "computercraft",
+    "_ver": "1.122.0",
+    "_desc": "ComputerCraft fork adding programmable computers, turtles and more to Minecraft.",
+    "_icon": "https://cdn.modrinth.com/data/gu7yAYhd/icon.png",
+    "_page": "https://modrinth.com/mod/cc-tweaked",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
+    "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar",
+    "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
+    "size": 91948,
+    "_mod": "Chat Heads",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "Wb5oqrBJ",
+    "_vid": "ZPylso9i",
+    "_id": "chat_heads",
+    "_ver": "0.15.7",
+    "_desc": "See who you're chatting with!",
+    "_icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "_page": "https://modrinth.com/mod/chat-heads",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/chatanimation-neoforge-1.3.6+mc1.21.jar",
+    "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/Cd7yymPi/chatanimation-neoforge-1.3.6%2Bmc1.21.jar",
+    "sha1": "299f68e16b49600c739b9571defb186634a51e9b",
+    "size": 1060695,
+    "_mod": "Chat Animation [Smooth Chat]",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "DnNYdJsx",
+    "_vid": "Cd7yymPi",
+    "_id": "chatanimation",
+    "_ver": "1.3.6+neoforge-1.21",
+    "_desc": "Makes chat messages appear with a smooth animation.",
+    "_icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "_page": "https://modrinth.com/mod/chatanimation",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar",
+    "sha1": "6f5395f58139802edfde7cb9170279f92f291971",
+    "size": 15020578,
+    "_mod": "Chipped",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "BAscRYKm",
+    "_vid": "eqVowbGc",
+    "_id": "chipped",
+    "_ver": "4.0.2",
+    "_desc": "Every block deserves a friend.",
+    "_icon": "https://cdn.modrinth.com/data/BAscRYKm/4faa514b4824672a0877d026bcd5a94bc8aad985_96.webp",
+    "_page": "https://modrinth.com/mod/chipped",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/cleanswing-1.10-1.21.jar",
+    "url": "https://edge.forgecdn.net/files/8746/293/cleanswing-1.10-1.21.jar",
+    "sha1": "1df3892b57ad00a75c5bb4a6f6b2749aa126e548",
+    "size": 9477,
+    "_mod": "Clean Swing Through Grass",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "915308",
+    "_vid": "8746293",
+    "_id": "cleanswing",
+    "_ver": "1.10",
+    "_desc": "Hit your Enemies even in Grass",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/880/242/256/256/638309008314655528.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/cloth-config-15.0.166-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+    "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+    "size": 1164704,
+    "_mod": "Cloth Config API",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "9s6osm5g",
+    "_vid": "hKRoaPL6",
+    "_id": "cloth_config",
+    "_ver": "15.0.166+neoforge",
+    "_desc": "Configuration Library for Minecraft Mods",
+    "_icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "_page": "https://modrinth.com/mod/cloth-config",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+    "size": 18382,
+    "_mod": "Clumps",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Wnxd13zP",
+    "_vid": "jo7lDoK4",
+    "_id": "clumps",
+    "_ver": "19.0.0.1",
+    "_desc": "Clumps XP orbs together to reduce lag",
+    "_icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "_page": "https://modrinth.com/mod/clumps",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/collective-1.21.1-8.99.jar",
+    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/SU4OzVNQ/collective-1.21.1-8.99.jar",
+    "sha1": "8bce375265133e7ade59bcc2422800dfed1f528d",
+    "size": 1776963,
+    "_mod": "Collective",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "e0M1UDsY",
+    "_vid": "SU4OzVNQ",
+    "_id": "collective",
+    "_ver": "1.21.1-8.99-fabric+forge+neo",
+    "_desc": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
+    "_icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
+    "_page": "https://modrinth.com/mod/collective",
+    "_loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ]
+  },
+  {
+    "path": "mods/compactflap-neoforge-1.21.1-1.0.4.1.jar",
+    "url": "https://cdn.modrinth.com/data/Rsk2MfzV/versions/OLen1ZcN/compactflap-neoforge-1.21.1-1.0.4.1.jar",
+    "sha1": "0018b99ee0a82e066d1acad4de389aae2426b812",
+    "size": 145237,
+    "_mod": "Create: Compact Flap",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Rsk2MfzV",
+    "_vid": "OLen1ZcN",
+    "_id": "compactflap",
+    "_ver": "1.0.4",
+    "_desc": "Adds the Compact Flap Bearing, which combines the functions of the Torsion Spring and Directional Gearshift from the Create: Aeronautics mod.",
+    "_icon": "https://cdn.modrinth.com/data/Rsk2MfzV/480be064da1502a63beb085102cd9548800e03a8_96.webp",
+    "_page": "https://modrinth.com/mod/create-compact-flap",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/compactgearbox-1.0.2.jar",
+    "url": "https://edge.forgecdn.net/files/8026/557/compactgearbox-1.0.2.jar",
+    "sha1": "c2c3b4cee586876b12356a8d8ac42cd44cda9edc",
+    "size": 164789,
+    "_mod": "Create: Compact Gearbox - Transmisson",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1527808",
+    "_vid": "8026557",
+    "_id": "compactgearbox",
+    "_ver": "1.0.2",
+    "_desc": "Compact multi-ratio gearboxes for Create, with manual and wireless (via Redstone Link) sequential shifting.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1780/565/256/256/639129794449553465.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-compact-gearbox-transmisson",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+    "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+    "sha1": "64b06920d5af018ae39f95fb32543e25f620e093",
+    "size": 77540,
+    "_mod": "Controlling",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "xv94TkTM",
+    "_vid": "oxEkNE0l",
+    "_id": "controlling",
+    "_ver": "19.0.7",
+    "_desc": "Adds a search bar to the Key-Bindings menu",
+    "_icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+    "_page": "https://modrinth.com/mod/controlling",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+    "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+    "size": 1805121,
+    "_mod": "Create: Copycats+",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "UT2M39wf",
+    "_vid": "zLlVJXf0",
+    "_id": "copycats",
+    "_ver": "3.0.11+mc.1.21.1-neoforge",
+    "_desc": "All the copycats you've ever wanted, combined into a single mod!",
+    "_icon": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
+    "_page": "https://modrinth.com/mod/copycats",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/corpse-neoforge-1.21.1-1.1.22.jar",
+    "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar",
+    "sha1": "0d73e082e4d5c0f185aa8030bcefb68c259d1107",
+    "size": 256780,
+    "_mod": "Corpse",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "WrpuIfhw",
+    "_vid": "SElnDbg1",
+    "_id": "corpse",
+    "_ver": "neoforge-1.21.1-1.1.22",
+    "_desc": "Never lose your items again!",
+    "_icon": "https://cdn.modrinth.com/data/WrpuIfhw/032925a79197e9e23be2c6a07d994b17e3363912.png",
+    "_page": "https://modrinth.com/mod/corpse",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/pJGcKPh1/versions/hTWoiitP/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+    "sha1": "2461e8df65eb46810ed15ca0771e8fcdaa28edef",
+    "size": 24162,
+    "_mod": "Corpse x Curios API Compat",
+    "side": "server",
+    "_src": "modrinth",
+    "_pid": "pJGcKPh1",
+    "_vid": "hTWoiitP",
+    "_id": "corpsecurioscompat",
+    "_ver": "4.2.1",
+    "_desc": "This little mod allows you to directly equip your Curios items to the respective slots",
+    "_icon": "https://cdn.modrinth.com/data/pJGcKPh1/5e2a59a14b112aa7814260b71adb09617cc4e4bf_96.webp",
+    "_page": "https://modrinth.com/mod/corpse-x-curios-api-compat",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+    "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/18SR4EJw/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+    "sha1": "ec9e35065ce3a49ecec6bd6ff7fec6992476f7bb",
+    "size": 3481341,
+    "_mod": "Crash Assistant",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "ix1qq8Ux",
+    "_vid": "18SR4EJw",
+    "_id": "crash_assistant",
+    "_ver": "1.11.12",
+    "_desc": "Shows a GUI after Minecraft crashes, immediately showing and analyzing all affected logs.",
+    "_icon": "https://cdn.modrinth.com/data/ix1qq8Ux/0850872f4de156ee91a8b1d1f71615cb4615bfa4_96.webp",
+    "_page": "https://modrinth.com/mod/crash-assistant",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_aeronautics_transmission_linkage-0.2.9.jar",
+    "url": "https://cdn.modrinth.com/data/Y1dq5ioE/versions/WoUjC6d4/create_aeronautics_transmission_linkage-0.2.9.jar",
+    "sha1": "408317e1fe8b44512007df662a342888acf67871",
+    "size": 736565,
+    "_mod": "Create Aeronautics: Transmission & Linkage",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Y1dq5ioE",
+    "_vid": "WoUjC6d4",
+    "_id": "aeronautics_utility_objects",
+    "_ver": "0.2.9",
+    "_desc": "An Aeronautics expansion mod that adds items useful for designing vehicles, as well as practical utility items such as universal joints and kinetic converters.",
+    "_icon": "https://cdn.modrinth.com/data/Y1dq5ioE/cbf77fa3e6e8e78b94a9325bb64a3107f7bf5523_96.webp",
+    "_page": "https://modrinth.com/mod/create-aeronautics-transmission-linkage",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_bb-1.0.8-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/j4ARnQwY/versions/nC19ZMKK/create_bb-1.0.8-1.21.1.jar",
+    "sha1": "59220d82cf962773e26778fc24c454e761368092",
+    "size": 2618795,
+    "_mod": "Create: Blocks & Bogies",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "j4ARnQwY",
+    "_vid": "nC19ZMKK",
+    "_id": "create_bb",
+    "_ver": "1.0.8-1.21.1",
+    "_desc": "Adds larger train bogies with (and without) valve gear, and more",
+    "_icon": "https://cdn.modrinth.com/data/j4ARnQwY/e727df07d9036cc08a12342901b4364b741df8c2_96.webp",
+    "_page": "https://modrinth.com/mod/blocks-bogies",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar",
+    "sha1": "62d5040bc2411dda50b09187d721388255b285a1",
+    "size": 6806594,
+    "_mod": "Create: Connected",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Vg5TIO6d",
+    "_vid": "nu0SRAzo",
+    "_id": "create_connected",
+    "_ver": "1.3.4-mc1.21.1",
+    "_desc": "QoL blocks that you wish existed in Create - Highly configurable, disable what you don't need",
+    "_icon": "https://cdn.modrinth.com/data/Vg5TIO6d/2e69151b9664c7f03f0568c5fdf1d44aa98db452_96.webp",
+    "_page": "https://modrinth.com/mod/create-connected",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_netherless-2.0.0-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/6YVagaSv/versions/krSe5fet/create_netherless-2.0.0-1.21.1.jar",
+    "sha1": "2d3499b77c8bcbe8c7a301750271c3d2a0b35cbe",
+    "size": 30883,
+    "_mod": "Create: Netherless",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "6YVagaSv",
+    "_vid": "krSe5fet",
+    "_id": "create_netherless",
+    "_ver": "2.0.0",
+    "_desc": "🚫Gather and automate Nether ressources without ever needing the Nether",
+    "_icon": "https://cdn.modrinth.com/data/6YVagaSv/f4d86132562664d3638adb50e44dbd1ae06f4c53_96.webp",
+    "_page": "https://modrinth.com/mod/create-netherless",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_parallel_tracks-1.0-SNAPSHOT.jar",
+    "url": "https://cdn.modrinth.com/data/axIhyBdH/versions/AKVCHOkH/create_parallel_tracks-1.0-SNAPSHOT.jar",
+    "sha1": "4e52ffa8c7ff9fde6bbee19f4c6d891a4cc560c2",
+    "size": 42778,
+    "_mod": "Create: Parallel Tracks",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "axIhyBdH",
+    "_vid": "AKVCHOkH",
+    "_id": "create_parallel_tracks",
+    "_ver": "1.0-1.21.1",
+    "_desc": "Lay perfectly-spaced parallel Create tracks in a single motion — dual lines, yards and multi-track mains, with a live preview",
+    "_page": "https://modrinth.com/mod/create-parallel-tracks",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_pattern_schematics-2.0.10.jar",
+    "url": "https://cdn.modrinth.com/data/cpqKG67r/versions/VSJhIkG2/create_pattern_schematics-2.0.10.jar",
+    "sha1": "e3dea574c3b3d590444796a42e8f7456280b1063",
+    "size": 221764,
+    "_mod": "Create: Pattern Schematics",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "cpqKG67r",
+    "_vid": "VSJhIkG2",
+    "_id": "create_pattern_schematics",
+    "_ver": "2.0.10",
+    "_desc": "Build with repeating schematics!",
+    "_icon": "https://cdn.modrinth.com/data/cpqKG67r/31f1d6d6ea7036ef303af5b401944c94c38045de_96.webp",
+    "_page": "https://modrinth.com/mod/create-pattern-schematics",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_radar-5.1.3-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar",
+    "sha1": "97223db64a0521016b4e906be02dc919cb60019e",
+    "size": 5736688,
+    "_mod": "Create: Radars",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "BLu2Yqfq",
+    "_vid": "ayKJWhGv",
+    "_id": "create_radar",
+    "_ver": "5.1.3-1.21.1",
+    "_desc": "Adding Radars (& more) to Create!",
+    "_icon": "https://cdn.modrinth.com/data/BLu2Yqfq/d2e206a0bbee73647a9ebf99607abbae5a8960c7_96.webp",
+    "_page": "https://modrinth.com/mod/create-radars",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_submarine-3.4.8.jar",
+    "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar",
+    "sha1": "5c1ae9efd408e8be0d373b36e37a0416ba4b2a19",
+    "size": 12435647,
+    "_mod": "Create Deep Seas [BETA]",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "mva5q4qZ",
+    "_vid": "ZL3n46XL",
+    "_id": "create_submarine",
+    "_ver": "3.4.8",
+    "_desc": "Submarine and boat in Create Aeronautics!",
+    "_icon": "https://cdn.modrinth.com/data/mva5q4qZ/f165f28003c4dfe2b3d0a1d98592d197832757a5_96.webp",
+    "_page": "https://modrinth.com/mod/create-deep-seas",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_tweaked_controllers-1.21.1-1.2.7.jar",
+    "url": "https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar",
+    "sha1": "6358da213d0eff982c3431a8d004a3e912f7957a",
+    "size": 303343,
+    "_mod": "Create: Tweaked Controllers",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "H6bJ8Ju4",
+    "_vid": "csCe2v7f",
+    "_id": "create_tweaked_controllers",
+    "_ver": "1.21.1-1.2.7",
+    "_desc": "An addon for the Create Minecraft mod that adds a way of controlling contraptions using an advanced controller",
+    "_icon": "https://cdn.modrinth.com/data/H6bJ8Ju4/4be0c8e0ca42f40e51e13ce4ec2d0640d2beaa70_96.webp",
+    "_page": "https://modrinth.com/mod/create-tweaked-controllers",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/N9QToVpw/versions/AEMRNsNS/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar",
+    "sha1": "ed0ff71df9bfe3b66b97c51a2834031084300a65",
+    "size": 235239,
+    "_mod": "Create: Ultimate Factory",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "N9QToVpw",
+    "_vid": "AEMRNsNS",
+    "_id": "create_ultimate_factory",
+    "_ver": "2.2.4",
+    "_desc": "An addon for the Create mod developed to increase automation possibilities, adding 30 (reasonably) balanced recipes to the game.",
+    "_icon": "https://cdn.modrinth.com/data/N9QToVpw/973e6f8a59b52aa91236d2fd54dd92d953148a5f_96.webp",
+    "_page": "https://modrinth.com/mod/create-ultimate-factory",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create-1.21.1-6.0.10.jar",
+    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+    "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+    "size": 19123767,
+    "_mod": "Create",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "LNytGWDc",
+    "_vid": "UjX6dr61",
+    "_id": "create",
+    "_ver": "6.0.10+mc1.21.1",
+    "_desc": "Aesthetic Technology that empowers the Player",
+    "_icon": "https://cdn.modrinth.com/data/LNytGWDc/61d716699bcf1ec42ed4926a9e1c7311be6087e2_96.webp",
+    "_page": "https://modrinth.com/mod/create",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+    "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+    "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+    "size": 33133981,
+    "_mod": "Create Aeronautics",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "oWaK0Q19",
+    "_vid": "demX2roU",
+    "_id": "aeronautics_bundled",
+    "_ver": "1.3.3+mc1.21.1",
+    "_desc": "Build anything from airships to planes and cars!",
+    "_icon": "https://cdn.modrinth.com/data/oWaK0Q19/f66b5589924884ffd81acb27f3ccb775867a962e_96.webp",
+    "_page": "https://modrinth.com/mod/create-aeronautics",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create-circuit-board-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AXwSxoUG/versions/clWXRR6e/create-circuit-board-1.21.1.jar",
+    "sha1": "3f8cc709dc874e5139bad7b8718059ded3296055",
+    "size": 344429,
+    "_mod": "Create: Circuit Board",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "AXwSxoUG",
+    "_vid": "clWXRR6e",
+    "_id": "createcircuitboard",
+    "_ver": "1.5",
+    "_desc": "A circuit board block that can use the Create redstone link system. It has a bunch of integrated logic gates and other useful components to program stuff really compactly and without delay (or with delay if wanted)",
+    "_icon": "https://cdn.modrinth.com/data/AXwSxoUG/a937b47389d97f056ad06936d3b449912d55ad20_96.webp",
+    "_page": "https://modrinth.com/mod/create-circuit-board",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create-enchantment-industry-2.5.4b.jar",
+    "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar",
+    "sha1": "48be078caf6be2b3e43787418625618dc39b7ae1",
+    "size": 1607432,
+    "_mod": "Create: Enchantment Industry",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "JWGBpFUP",
+    "_vid": "L6VSDdC4",
+    "_id": "create_enchantment_industry",
+    "_ver": "2.5.4b",
+    "_desc": "Automatic Enchanting, with Create",
+    "_icon": "https://cdn.modrinth.com/data/JWGBpFUP/9571cd419c5eee9f2017f0b6f7cf6e81c665723b_96.webp",
+    "_page": "https://modrinth.com/mod/create-enchantment-industry",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/create-voltworks-1.21.1-1.6.4.jar",
+    "url": "https://edge.forgecdn.net/files/9609/558/create-voltworks-1.21.1-1.6.4.jar",
+    "sha1": "ea2b9c3b9d32e825f3f2a46bf79c233ad4b1f845",
+    "size": 2167400,
+    "_mod": "CEE: Voltworks",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1717584",
+    "_vid": "9609558",
+    "_id": "voltworks",
+    "_ver": "1.6.4",
+    "_desc": "Create: Electro Energetics add-on with circuit boards, a board editor and wall-mounted wires.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2078/935/256/256/639262745719978663.jpg",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/cee-voltworks",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createaddition-1.7.2.jar",
+    "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+    "sha1": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+    "size": 1772844,
+    "_mod": "Create Crafts & Additions",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "kU1G12Nn",
+    "_vid": "hsjVajlP",
+    "_id": "createaddition",
+    "_ver": "neoforge-1.21.1-1.7.2",
+    "_desc": "Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy",
+    "_icon": "https://cdn.modrinth.com/data/kU1G12Nn/d8d1ec226747a800ba175f70ad00a80f37047cb6_96.webp",
+    "_page": "https://modrinth.com/mod/createaddition",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createaeronauticscurios-neoforge-1.21.1-2.3.jar",
+    "url": "https://cdn.modrinth.com/data/XdeUdp2p/versions/vE0e9VSi/createaeronauticscurios-neoforge-1.21.1-2.3.jar",
+    "sha1": "cb04ac36f4b542a072c860297dfe8b273228a41c",
+    "size": 45263,
+    "_mod": "Create Aeronautics x Curios API Compat",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "XdeUdp2p",
+    "_vid": "vE0e9VSi",
+    "_id": "aeronautics_curios_compat",
+    "_ver": "2.3",
+    "_desc": "Adds full Curios API support to Create Aeronautics.",
+    "_icon": "https://cdn.modrinth.com/data/XdeUdp2p/eeefadf1bd02cc07398f16f4a844f174d152edf2_96.webp",
+    "_page": "https://modrinth.com/mod/create-aeronautics-x-curios-api-compat",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createbetterfps-1.21.1-1.1.5.jar",
+    "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar",
+    "sha1": "c06111569e30af58d1cec4b4ee4b545f0021172a",
+    "size": 26542,
+    "_mod": "CreateBetterFps",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "lMYIHZNH",
+    "_vid": "dxmPYimo",
+    "_id": "createbetterfps",
+    "_ver": "1.1.5",
+    "_desc": "Improve your Create FPS when shaderpack is on, up to 50%",
+    "_icon": "https://cdn.modrinth.com/data/lMYIHZNH/4f72dc6090f7cc20ebe314103151f86101bf4691_96.webp",
+    "_page": "https://modrinth.com/mod/createbetterfps",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+    "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d",
+    "size": 3771506,
+    "_mod": "Create Big Cannons",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "GWp4jCJj",
+    "_vid": "bOiDu0LS",
+    "_id": "createbigcannons",
+    "_ver": "5.11.7",
+    "_desc": "A Minecraft mod for building large cannons with the Create mod.",
+    "_icon": "https://cdn.modrinth.com/data/GWp4jCJj/39d228c7abac7bb782db7d3f203a24beb164455f_96.webp",
+    "_page": "https://modrinth.com/mod/create-big-cannons",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createcmo-1.3.0-create-6.0.x-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/pd8eLyMu/versions/ycFZHTiY/createcmo-1.3.0-create-6.0.x-neoforge-1.21.1.jar",
+    "sha1": "ba855fa2dc3c01dcbf7dcac5adde81f00fd44dd0",
+    "size": 77833,
+    "_mod": "Create: Configurable Machine Outputs",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "pd8eLyMu",
+    "_vid": "ycFZHTiY",
+    "_id": "createcmo",
+    "_ver": "1.3.0",
+    "_desc": "Take control of your create machinery automation! This mod lets you choose which recipe your millstones, crushing wheels and presses use when multiple addons create conflicting recipes, ensuring predictable and reliable automated systems.",
+    "_icon": "https://cdn.modrinth.com/data/pd8eLyMu/1d44b055420367b74a11fc92d0e601b3631f4620_96.webp",
+    "_page": "https://modrinth.com/mod/create-configurable-crushing-wheel",
+    "_loaders": [
+      "forge",
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createcobblestone-1.5.1+neoforge-1.21.1-160.jar",
+    "url": "https://cdn.modrinth.com/data/ihpnEd80/versions/yJiZnWZD/createcobblestone-1.5.1%2Bneoforge-1.21.1-160.jar",
+    "sha1": "b8c4bb988a38a733258ff7c882c873f07df4aaa1",
+    "size": 573579,
+    "_mod": "Create Cobblestone",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "ihpnEd80",
+    "_vid": "yJiZnWZD",
+    "_id": "createcobblestone",
+    "_ver": "1.5.1+neoforge-1.21.1-160",
+    "_desc": "Adds a block generating cobblestone using SU, stopping cobblestone generators from eating your frames.",
+    "_icon": "https://cdn.modrinth.com/data/ihpnEd80/3b04d5b3830e1f685d78fa765f928d94f11f5d65_96.webp",
+    "_page": "https://modrinth.com/mod/create-cobblestone",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createdeco-2.1.3.jar",
+    "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+    "sha1": "93d9eff58b46c6953e907d071e6be4e3ce07be38",
+    "size": 3328498,
+    "_mod": "Create Deco",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "sMvUb4Rb",
+    "_vid": "qrcMVoBD",
+    "_id": "createdeco",
+    "_ver": "2.1.3",
+    "_desc": "Industrial decoration themed around the aesthetics of the Create mod.",
+    "_icon": "https://cdn.modrinth.com/data/sMvUb4Rb/b60e1330b10bd1d7b1f2c0b7337a25f73b0eb555_96.webp",
+    "_page": "https://modrinth.com/mod/create-deco",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createdeliveryrequired-1.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/hSTW3jx7/versions/NOeDEseI/createdeliveryrequired-1.0.2.jar",
+    "sha1": "6f175ae10ab5cee2e9f3e40e0cc096ca2263c01e",
+    "size": 467452,
+    "_mod": "Create Aeronautics: Delivery Required",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "hSTW3jx7",
+    "_vid": "NOeDEseI",
+    "_id": "createdeliveryrequired",
+    "_ver": "1.0.2",
+    "_desc": "Buy and Sell items using Aeronautics Contraptions",
+    "_icon": "https://cdn.modrinth.com/data/hSTW3jx7/de30fc63673c9cc02d18504f4581b5bfd51917d1_96.webp",
+    "_page": "https://modrinth.com/mod/create-aeronautics-delivery-required",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/CreateDragonsPlus-1.11.9.jar",
+    "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar",
+    "sha1": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
+    "size": 1085674,
+    "_mod": "Create: Dragons Plus",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "dzb1a5WV",
+    "_vid": "b0u9vk8C",
+    "_id": "create_dragons_plus",
+    "_ver": "1.11.9",
+    "_desc": "Provide convenient features to players and dev utilities for Create addon developers.",
+    "_icon": "https://cdn.modrinth.com/data/dzb1a5WV/b31b508ca740a1f8eadc18c753190f2605cb6651_96.webp",
+    "_page": "https://modrinth.com/mod/create-dragons-plus",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/SKKe0Z1S/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+    "sha1": "67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d",
+    "size": 504211,
+    "_mod": "Create: LazyTick",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Z0d7hFh4",
+    "_vid": "SKKe0Z1S",
+    "_id": "createlazytick",
+    "_ver": "1.21.1-2.7.36-6.0.10",
+    "_desc": "A commitment to optimizing Create lag in large quantities!",
+    "_icon": "https://cdn.modrinth.com/data/Z0d7hFh4/376da0269331a8a612ef49ec264021fcea2b46d3_96.webp",
+    "_page": "https://modrinth.com/mod/createlazytick",
+    "_loaders": [
+      "forge",
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createnuclear-2.0.2-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/z611fdf7/versions/uTHdAs6t/createnuclear-2.0.2-neoforge.jar",
+    "sha1": "931b325e98245b9efa1606e44d4c797d249fcf63",
+    "size": 8551251,
+    "_mod": "Create Nuclear",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "z611fdf7",
+    "_vid": "uTHdAs6t",
+    "_id": "createnuclear",
+    "_ver": "2.0.2",
+    "_desc": "A Create addon that adds nuclear reactors to Create, along with all the dangers associated with radiation!",
+    "_icon": "https://cdn.modrinth.com/data/z611fdf7/100fd84c2390fd4bde548e30b9624ee1fa32c018_96.webp",
+    "_page": "https://modrinth.com/mod/createnuclear",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Jdbbtt0i/versions/kVi3TESX/CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar",
+    "sha1": "5cd4817442ae95f886a2d31534166e9883ed4bb2",
+    "size": 1894517,
+    "_mod": "Create: Numismatics",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Jdbbtt0i",
+    "_vid": "kVi3TESX",
+    "_id": "numismatics",
+    "_ver": "1.1.0+neoforge-mc1.21.1",
+    "_desc": "Aesthetic & Functional Create styled currency mod",
+    "_icon": "https://cdn.modrinth.com/data/Jdbbtt0i/76780a6d2fc792ff55d613cbc8041c80b0814bfd_96.webp",
+    "_page": "https://modrinth.com/mod/numismatics",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createpropulsion-2.1.jar",
+    "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar",
+    "sha1": "102e89bb34be37f7e856d8f27903bcb67d08dc8e",
+    "size": 2185379,
+    "_mod": "Create Propulsion: Simulated",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "ApkoHNO9",
+    "_vid": "wejNGLcX",
+    "_id": "createpropulsion",
+    "_ver": "2.1",
+    "_desc": "Port of Create: Propulsion mod to NeoForge 1.21.1 with support of Sable and Create: Aeronautics",
+    "_icon": "https://cdn.modrinth.com/data/ApkoHNO9/3db5f942d7d2b02a157ec62e9cbfb24a2d9d1f30_96.webp",
+    "_page": "https://modrinth.com/mod/create-propulsion-simulated",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/CreateRadiologistics-1.1.4.jar",
+    "url": "https://edge.forgecdn.net/files/9265/504/CreateRadiologistics-1.1.4.jar",
+    "sha1": "b6b4137c5594d0d9101bd8f099a9ceaad30ea59c",
+    "size": 4310710,
+    "_mod": "Create : radiologistics",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1556290",
+    "_vid": "9265504",
+    "_id": "radiologistics",
+    "_ver": "1.1.4",
+    "_desc": "Unleash wireless connectivity and node-based logic programming in your Create contraptions",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1831/143/256/256/639155473553811867.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-radiologistics",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/yutkbx5l/createrailwaysnavigator-0.10.1-beta%2Bmc1.21.1-neoforge.jar",
+    "sha1": "aa3e6b60b89a29aefd0a9bb9781195f71affdbb5",
+    "size": 4677603,
+    "_mod": "Create Railways Navigator",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Dq3STxps",
+    "_vid": "yutkbx5l",
+    "_id": "createrailwaysnavigator",
+    "_ver": "0.10.1-beta+1.21.1-neoforge",
+    "_desc": "A Minecraft Create Mod addon that adds several new features related to train navigation, such as improved display boards, a navigator for searching routes, new schedule entries, and more.",
+    "_icon": "https://cdn.modrinth.com/data/Dq3STxps/10e1b3796f2fcf5b70bb77110e68b59c750310ac_96.webp",
+    "_page": "https://modrinth.com/mod/create-railways-navigator",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/createtransmission-1.2.2+neoforge-create6-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/QFCkBuIh/versions/dOsq88jX/createtransmission-1.2.2%2Bneoforge-create6-1.21.1.jar",
+    "sha1": "60e020b39a243e4eca5d15e3c9299fcdf8ed20d2",
+    "size": 250901,
+    "_mod": "Create: Transmission!",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "QFCkBuIh",
+    "_vid": "dOsq88jX",
+    "_id": "createtransmission",
+    "_ver": "1.2.2+neoforge-create6-1.21.1",
+    "_desc": "Minecraft Create addon that adds a single block: Transmission Chain! This block can be used to power belts in a cleaner way without using encased chain drive.",
+    "_icon": "https://cdn.modrinth.com/data/QFCkBuIh/4467f6ee6e34b5f1a0b988ca456ba71d5b1a3a04_96.webp",
+    "_page": "https://modrinth.com/mod/create-transmission",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+    "sha1": "2ca5500e5dfb66a074dd80a7569fdfe866c18b24",
+    "size": 1245564,
+    "_mod": "CreativeCore",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "OsZiaDHq",
+    "_vid": "7vkRUaIC",
+    "_id": "creativecore",
+    "_ver": "2.13.58",
+    "_desc": "A core mod",
+    "_icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+    "_page": "https://modrinth.com/mod/creativecore",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Cuffed-1.21.1-1.1.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/NQ1C5Ka9/versions/W3mjcNN5/Cuffed-1.21.1-1.1.1-neoforge.jar",
+    "sha1": "5985a68ce405b64e7c40a22155356a526299c433",
+    "size": 1795245,
+    "_mod": "Cuffed Ported",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "NQ1C5Ka9",
+    "_vid": "W3mjcNN5",
+    "_id": "cuffed_ported",
+    "_ver": "1.1.1",
+    "_desc": "This mod ported the functionality of the Cuffed mod to version 1.21.1 The mod adds handcuffs and other prison elements",
+    "_icon": "https://cdn.modrinth.com/data/NQ1C5Ka9/355301010ea0754a84da5e1da872474dda70c9e7_96.webp",
+    "_page": "https://modrinth.com/mod/cuffed-ported",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+    "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+    "size": 411934,
+    "_mod": "Curios API",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "vvuO3ImH",
+    "_vid": "8lywiRts",
+    "_id": "curios",
+    "_ver": "9.6.1+1.21.1",
+    "_desc": "A flexible and expandable accessory/equipment API for users and developers.",
+    "_icon": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
+    "_page": "https://modrinth.com/mod/curios",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/deck_the_fir-neoforge-1.21.1-1.0.0.jar",
+    "url": "https://edge.forgecdn.net/files/10211/578/deck_the_fir-neoforge-1.21.1-1.0.0.jar",
+    "sha1": "b15b49cec0f9a1c3f597f162986814c81ed5f70e",
+    "size": 633724,
+    "_mod": "Deck the Fir",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1866910",
+    "_vid": "10211578",
+    "_id": "deck_the_fir",
+    "_ver": "1.0.0",
+    "_desc": "Christmas tree decorating by hand: hang any item on the branches of a fir, wind lights and garlands round it and put a star on top, alone or with a friend.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2290/464/256/256/639325659568613467.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/deck-the-fir",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+    "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1zt17WsC/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+    "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
+    "size": 105507,
+    "_mod": "Default Options",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "WEg59z5b",
+    "_vid": "1zt17WsC",
+    "_id": "defaultoptions",
+    "_ver": "21.1.8+neoforge-1.21.1",
+    "_desc": "Ship default options or keybinds without having to overwrite an existing options.txt.",
+    "_icon": "https://cdn.modrinth.com/data/WEg59z5b/ce5654a0aaa534f6a7c203870c67d09c4b80aedb_96.webp",
+    "_page": "https://modrinth.com/mod/default-options",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/deployer-1.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/XbXzZKZG/deployer-1.2.0.jar",
+    "sha1": "c08639392b9eafdd64a4c57b58d709e2c56dfb93",
+    "size": 2114477,
+    "_mod": "Create: Deployer API",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "OZhUIuou",
+    "_vid": "XbXzZKZG",
+    "_id": "deployer",
+    "_ver": "1.2.0",
+    "_desc": "Deployer is a Create library addon that extends logistics, gauges, and fluid systems while prioritizing stability over compatibility.",
+    "_icon": "https://cdn.modrinth.com/data/OZhUIuou/62f8268c78cafc3bc26f02fa4d1cee52fc973e0c_96.webp",
+    "_page": "https://modrinth.com/mod/deployer",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Design-n-Decor-1.21.1-2.2b.jar",
+    "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar",
+    "sha1": "ff5f0411a3d82e15d69b65617128f6d54e818e1b",
+    "size": 6329899,
+    "_mod": "Create: Design n' Decor",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "x49wilh8",
+    "_vid": "uQsIRky8",
+    "_id": "dndecor",
+    "_ver": "2.2b",
+    "_desc": "a create addon that adds decor blocks to spice up your factory!",
+    "_icon": "https://cdn.modrinth.com/data/x49wilh8/c52e15692d7911bd7a74413ca97d4e98ece0cefb_96.webp",
+    "_page": "https://modrinth.com/mod/create-design-n-decor",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+    "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/vVPVsSLy/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+    "sha1": "b1352e067553a455881481039a83bd393d7d6b97",
+    "size": 2086886,
+    "_mod": "Diegesis",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "pyljrXOa",
+    "_vid": "vVPVsSLy",
+    "_id": "diegesis",
+    "_ver": "1.0.0-beta.27+1.21.1-neoforge",
+    "_desc": "Library for in-world block interfaces: the camera moves to the block and players work with its 3D parts directly, without a GUI.",
+    "_icon": "https://cdn.modrinth.com/data/pyljrXOa/c0d5b07a2a47c4e7949e9496d6286370ef764a3b_96.webp",
+    "_page": "https://modrinth.com/mod/diegesis-api",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/diorama-0.14.0+neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/Yy4C9tjR/diorama-0.14.0%2Bneoforge-1.21.1.jar",
+    "sha1": "c73ec559bb110c7cb0b7123b63f9d12d1c300ff7",
+    "size": 2034910,
+    "_mod": "Diorama",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "kwpTgbCk",
+    "_vid": "Yy4C9tjR",
+    "_id": "diorama",
+    "_ver": "0.14.0+neoforge-1.21.1",
+    "_desc": "A minimap and world map drawn at an angle, like a model of your world on a table. Towers stand up, cliffs have faces and trees cast shadows.",
+    "_icon": "https://cdn.modrinth.com/data/kwpTgbCk/878184495f64705ac4d69e9ee62b7a0eac2a5139_96.webp",
+    "_page": "https://modrinth.com/mod/diorama-map",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/displaydelight-1.7.0.jar",
+    "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/xiS3GrrW/displaydelight-1.7.0.jar",
+    "sha1": "0d2040a348a1d42907561babff9ac983c466b825",
+    "size": 1144367,
+    "_mod": "Display Delight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "yXepZhp8",
+    "_vid": "xiS3GrrW",
+    "_id": "displaydelight",
+    "_ver": "1.7.0",
+    "_desc": "Allows to place every food item in Farmer's Delight in 3D",
+    "_icon": "https://cdn.modrinth.com/data/yXepZhp8/6d0f9b7d32daa48550f8d658f5dc824657a293c3_96.webp",
+    "_page": "https://modrinth.com/mod/display-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/dj-nightclub-neoforge-1.21.1-1.6.0.jar",
+    "url": "https://edge.forgecdn.net/files/10066/773/dj-nightclub-neoforge-1.21.1-1.6.0.jar",
+    "sha1": "916de619e2b9f7d55aeb51fa29db2ee2663e6dd5",
+    "size": 2002466,
+    "_mod": "DJ Nightclub",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1759159",
+    "_vid": "10066773",
+    "_id": "dj_nightclub",
+    "_ver": "1.6.0",
+    "_desc": "A real DJ booth for Minecraft: two-deck mixer with scratching, RGB lights, lasers, pyro and server-wide song sharing.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2314/182/256/256/639331885802867734.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/dj-nightclub",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/DnDesires-1.21.1-2.3a-BETA.jar",
+    "url": "https://cdn.modrinth.com/data/JmybsfWs/versions/bqMxf6Ua/DnDesires-1.21.1-2.3a-BETA.jar",
+    "sha1": "72635119b4bcc49b050c50d6cbb1abb02bb3982a",
+    "size": 1249099,
+    "_mod": "Create: Dreams & Desires",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "JmybsfWs",
+    "_vid": "bqMxf6Ua",
+    "_id": "dndesires",
+    "_ver": "2.3a-BETA",
+    "_desc": "A mod that adds random stuff & that may try to fit within creates theme!",
+    "_icon": "https://cdn.modrinth.com/data/JmybsfWs/10e9ec54bd09e581dda15fc57eb754eca199ef10_96.webp",
+    "_page": "https://modrinth.com/mod/create-dreams-and-desires",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/dragonlib-3.1.0-beta.2+mc1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/GLpFIQD9/dragonlib-3.1.0-beta.2%2Bmc1.21.1-neoforge.jar",
+    "sha1": "a71c9682b92b5170f527cc6cdb636397bf324b1d",
+    "size": 2944069,
+    "_mod": "DragonLib",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "sbIsGaOV",
+    "_vid": "GLpFIQD9",
+    "_id": "dragonlib",
+    "_ver": "3.1.0-beta.2+1.21.1-neoforge",
+    "_desc": "DragonLib is a small and simple library mod which contains code that is used by most of my mods.",
+    "_icon": "https://cdn.modrinth.com/data/sbIsGaOV/bf369e041e8f59a8bf72721bbc60d3d1c376388c_96.webp",
+    "_page": "https://modrinth.com/mod/dragonlib",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/drivebywire-0.3.0.jar",
+    "url": "https://edge.forgecdn.net/files/8247/104/drivebywire-0.3.0.jar",
+    "sha1": "217cb078513ba01d542d3665ed7271af1f270ecb",
+    "size": 273144,
+    "_mod": "Drive-By-Wire With Sable",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1520378",
+    "_vid": "8247104",
+    "_id": "drivebywire",
+    "_ver": "0.3.0",
+    "_desc": "Port Drive-By-Wire Mod to Sable. Control your Sable vehicles via Cables",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1767/510/256/256/639123335333019302.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/drive-by-wire-with-sable",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/drivebywire-typewriter-1.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/lDYpnxit/versions/Zu7emlh1/drivebywire-typewriter-1.2.0.jar",
+    "sha1": "ec9eff217478db0250560cb40294f64966ea0ffe",
+    "size": 176414,
+    "_mod": "Drive-By-Wire:Typewriter",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "lDYpnxit",
+    "_vid": "Zu7emlh1",
+    "_id": "drivebywiretypewriter",
+    "_ver": "1.2.0",
+    "_desc": "Drive-By-Wire Addon, add Linked Typewriter style control, making each key a wire signal channel.",
+    "_icon": "https://cdn.modrinth.com/data/lDYpnxit/631ea30dd9af4e87b9f8db413f7593cf5551bef6_96.webp",
+    "_page": "https://modrinth.com/mod/drive-by-wiretypewriter",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar",
+    "sha1": "87fb529cbb220a33fedf45a4a6f2269b8e00fffe",
+    "size": 215883,
+    "_mod": "MmmMmmMmmMmm",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Adega8YN",
+    "_vid": "DldwQTMc",
+    "_id": "dummmmmmy",
+    "_ver": "1.21-2.1.2",
+    "_desc": "Target Dummy that show damage dealt and can be equipped with armor",
+    "_icon": "https://cdn.modrinth.com/data/Adega8YN/f5e7ffbd18426c584bd43b59770fb2965d420c9f.png",
+    "_page": "https://modrinth.com/mod/mmmmmmmmmmmm",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+    "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+    "size": 220193,
+    "_mod": "Dynamic FPS",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "LQ3K71Q1",
+    "_vid": "T238FZpQ",
+    "_id": "dynamic_fps",
+    "_ver": "3.11.4",
+    "_desc": "Reduce resource usage while Minecraft is in the background, idle, or on battery.",
+    "_icon": "https://cdn.modrinth.com/data/LQ3K71Q1/5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp",
+    "_page": "https://modrinth.com/mod/dynamic-fps",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/electroenergetics-1.21.1-1.1.4.jar",
+    "url": "https://cdn.modrinth.com/data/qYJdIoAx/versions/ZMfRgLy5/electroenergetics-1.21.1-1.1.4.jar",
+    "sha1": "e2e7dfa11767d17920571e1c7d2c37211421539c",
+    "size": 4774719,
+    "_mod": "Create: Electro Energetics",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "qYJdIoAx",
+    "_vid": "ZMfRgLy5",
+    "_id": "electroenergetics",
+    "_ver": "1.21.1-1.1.4",
+    "_desc": "A realistic(-ish) electricity Create addon that focuses on the generation, transmission, distribution and utilization of electric energy. Also electric trains.",
+    "_icon": "https://cdn.modrinth.com/data/qYJdIoAx/2afc143d45e36e7adb76a963083fba0d516b8461_96.webp",
+    "_page": "https://modrinth.com/mod/create-electro-energetics",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+    "sha1": "1228c7597c4b6cbaec10a090f9b5b471ca9042d4",
+    "size": 861829,
+    "_mod": "Emotecraft",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "pZ2wrerK",
+    "_vid": "fu6N0NgM",
+    "_id": "emotecraft",
+    "_ver": "2.4.12+1.21.1-forge",
+    "_desc": "Create your own emotes in Minecraft.",
+    "_icon": "https://cdn.modrinth.com/data/pZ2wrerK/eed7e2c9851392e5879c7d7cb763f142f124e6d2_96.webp",
+    "_page": "https://modrinth.com/mod/emotecraft",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
+    "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/IktklYWh/enchdesc-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "4d453df785ac21e0e7389cba949f4fa460c3e267",
+    "size": 82648,
+    "_mod": "Enchantment Descriptions",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "UVtY3ZAC",
+    "_vid": "IktklYWh",
+    "_id": "enchdesc",
+    "_ver": "21.1.11",
+    "_desc": "Provides a way to get enchantment descriptions from enchanted books.",
+    "_icon": "https://cdn.modrinth.com/data/UVtY3ZAC/1f857baf3d1f78e40343925176c084838c91a891_96.webp",
+    "_page": "https://modrinth.com/mod/enchantment-descriptions",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+    "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+    "size": 1526850,
+    "_mod": "Entity Culling",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "NNAgCjsB",
+    "_vid": "pp9lpd91",
+    "_id": "entityculling",
+    "_ver": "1.12.3",
+    "_desc": "Using async path-tracing to hide Block-/Entities that are not visible",
+    "_icon": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
+    "_page": "https://modrinth.com/mod/entityculling",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/expandeddelight-0.1.4.jar",
+    "url": "https://cdn.modrinth.com/data/e9V6wFcR/versions/RTRYPIJp/expandeddelight-0.1.4.jar",
+    "sha1": "cf26fe18c3a9deec525fe0f0e7c2d3b9f4e9f484",
+    "size": 547554,
+    "_mod": "Expanded Delight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "e9V6wFcR",
+    "_vid": "RTRYPIJp",
+    "_id": "expandeddelight",
+    "_ver": "0.1.4-neoforge",
+    "_desc": "An addon mod for Farmer's Delight\nthat adds many more crops and functionality to the base mod",
+    "_icon": "https://cdn.modrinth.com/data/e9V6wFcR/4cbbace573b20628290929948a77c74d95ed7a70.png",
+    "_page": "https://modrinth.com/mod/expanded-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
+    "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar",
+    "sha1": "6964c32c57f27297d2d773b2ff6d43b3807fa32a",
+    "size": 2206630,
+    "_mod": "Exposure",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "hB899VmG",
+    "_vid": "tjX0GpFW",
+    "_id": "exposure",
+    "_ver": "1.9.21",
+    "_desc": "Camera mod with focus on process and aesthetics",
+    "_icon": "https://cdn.modrinth.com/data/hB899VmG/58e78eeca0f5185ac349e8d08a3aafdc0a96180d.gif",
+    "_page": "https://modrinth.com/mod/exposure",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/extra_gauges-2.3.0.jar",
+    "url": "https://cdn.modrinth.com/data/6YJgomwt/versions/4cPNISPk/extra_gauges-2.3.0.jar",
+    "sha1": "738be51af9c90456d272e01d559cf40fe46a969b",
+    "size": 1132932,
+    "_mod": "Create: Extra Gauges",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "6YJgomwt",
+    "_vid": "4cPNISPk",
+    "_id": "extra_gauges",
+    "_ver": "2.3.0",
+    "_desc": "Adds new gauges to handle complex logics!",
+    "_icon": "https://cdn.modrinth.com/data/6YJgomwt/8f0112e1be660c212013823a848c467660a0dc48_96.webp",
+    "_page": "https://modrinth.com/mod/extra-gauges",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/extradelight-2.7.2.jar",
+    "url": "https://cdn.modrinth.com/data/yRrY3XII/versions/QQ4o8Xu6/extradelight-2.7.2.jar",
+    "sha1": "4b543ab53a09304481d29ea663328d91346f48f7",
+    "size": 11569224,
+    "_mod": "ExtraDelight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "yRrY3XII",
+    "_vid": "QQ4o8Xu6",
+    "_id": "extradelight",
+    "_ver": "2.7.2",
+    "_desc": "Extra Delight is an addon for Farmer's Delight with the aim to bring more cooking workstations and recipes to go along with them.",
+    "_icon": "https://cdn.modrinth.com/data/yRrY3XII/cec2396cf9f6f74a5b0cff196301a4b8b8124e1e.png",
+    "_page": "https://modrinth.com/mod/extradelight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/fairylights-neoforge-1.21.1-1.3.1.jar",
+    "url": "https://cdn.modrinth.com/data/wKhMANDF/versions/FbQyjAdN/fairylights-neoforge-1.21.1-1.3.1.jar",
+    "sha1": "3ff2b16462f3b50e6a8c762ee915f2fb3519adb1",
+    "size": 1942575,
+    "_mod": "Fairy Lights",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "wKhMANDF",
+    "_vid": "FbQyjAdN",
+    "_id": "fairylights",
+    "_ver": "1.3.1",
+    "_desc": "Decorative hanging lights that can have any combination of light variants of any dye color, with Sable support and Flywheel optimizations.",
+    "_icon": "https://cdn.modrinth.com/data/wKhMANDF/e4aa6616ef0edd04f2a09dc61f164b300e85c1f8.png",
+    "_page": "https://modrinth.com/mod/fairylights",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+    "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+    "size": 3160490,
+    "_mod": "Farmer's Delight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "R2OftAxM",
+    "_vid": "XTVZDOol",
+    "_id": "farmersdelight",
+    "_ver": "1.21.1-1.3.4",
+    "_desc": "A cozy expansion to farming and cooking!",
+    "_icon": "https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png",
+    "_page": "https://modrinth.com/mod/farmers-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+    "url": "https://edge.forgecdn.net/files/8130/121/FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+    "sha1": "94262398153d7ca5dc9ffb93e49acdbad85af223",
+    "size": 558909,
+    "_mod": "Farmers Structures",
+    "side": "server",
+    "_src": "curseforge",
+    "_pid": "1088877",
+    "_vid": "8130121",
+    "_id": "farmers_structures",
+    "_ver": "1.0.6",
+    "_desc": "New structures for Farmers Delight that teach the player how to use the mechanics of this mod and are just beautiful!",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1838/260/256/256/639158703010984386.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/farmers-structures",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/vf74cTxe/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+    "sha1": "28c2356b5b95e3e1829234efc12f2b6b31581d4e",
+    "size": 10412,
+    "_mod": "Fast IP Ping",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "9mtu0sUO",
+    "_vid": "vf74cTxe",
+    "_id": "fastipping",
+    "_ver": "v1.0.13-mc1.21.1-neoforge",
+    "_desc": "Yeet the laggy reversed DNS lookup for literal IP server addresses",
+    "_icon": "https://cdn.modrinth.com/data/9mtu0sUO/dca186a8a57d45ad06e88de6cfc45d4cc4c6a0ba.png",
+    "_page": "https://modrinth.com/mod/fast-ip-ping",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ferritecore-7.0.3-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+    "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+    "size": 121559,
+    "_mod": "FerriteCore",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "uXXizFIs",
+    "_vid": "x7kQWVju",
+    "_id": "ferritecore",
+    "_ver": "7.0.3-neoforge",
+    "_desc": "Memory usage optimizations",
+    "_icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+    "_page": "https://modrinth.com/mod/ferrite-core",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/fluid-2.1.7.jar",
+    "url": "https://edge.forgecdn.net/files/9791/292/fluid-2.1.7.jar",
+    "sha1": "9c26201d75f5118866b06703f87749bad224f253",
+    "size": 2241105,
+    "_mod": "Create: Fluid",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1346709",
+    "_vid": "9791292",
+    "_id": "fluid",
+    "_ver": "2.1.7",
+    "_desc": "Enhance fluid logistics and processing system for Create",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1440/955/256/256/638934218963403140.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-fluid",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+    "url": "https://edge.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar",
+    "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
+    "size": 387334,
+    "_mod": "Framework",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "549225",
+    "_vid": "7530361",
+    "_id": "framework",
+    "_ver": "0.13.11",
+    "_desc": "A common library powering all of MrCrayfish's Mods",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/871/312/256/256/638288810018379517.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/framework",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/fruitsdelight-1.2.14-2.jar",
+    "url": "https://edge.forgecdn.net/files/9787/901/fruitsdelight-1.2.14-2.jar",
+    "sha1": "d0a84a80384f878fcd6d312f04219d66174ce3a8",
+    "size": 1929472,
+    "_mod": "Fruits Delight",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "943774",
+    "_vid": "9787901",
+    "_id": "fruitsdelight",
+    "_ver": "1.2.14+2",
+    "_desc": "Adds fruits, jelly, juice, and fruit-based food in Farmer's Delight style",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/912/129/256/256/638367302768681419.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/fruits-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ftb-chunks-neoforge-2101.1.25.jar",
+    "url": "https://edge.forgecdn.net/files/10122/163/ftb-chunks-neoforge-2101.1.25.jar",
+    "sha1": "41188aab15ee24572ed045e3af9ff49732fae227",
+    "size": 671428,
+    "_mod": "FTB Chunks (NeoForge)",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "314906",
+    "_vid": "10122163",
+    "_id": "ftbchunks",
+    "_ver": "2101.1.25",
+    "_desc": "A mod that allows you to claim chunks to protect your blocks and view minimap / large map",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/972/573/256/256/638474885347244172.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ftb-essentials-neoforge-2101.1.10.jar",
+    "url": "https://edge.forgecdn.net/files/8442/866/ftb-essentials-neoforge-2101.1.10.jar",
+    "sha1": "fa7b3d1b06c0285dcbe8e53a27d44cd7f8d15726",
+    "size": 217288,
+    "_mod": "FTB Essentials (Forge & Fabric)",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "410811",
+    "_vid": "8442866",
+    "_id": "ftbessentials",
+    "_ver": "2101.1.10",
+    "_desc": "Adds many essential utility commands for servers",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/972/569/256/256/638474884133404936.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/ftb-essentials",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ftb-library-neoforge-2101.1.41.jar",
+    "url": "https://edge.forgecdn.net/files/10116/940/ftb-library-neoforge-2101.1.41.jar",
+    "sha1": "74f01c5288fa370996e18260597b46ec58bc4c55",
+    "size": 1709635,
+    "_mod": "FTB Library (NeoForge)",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "404465",
+    "_vid": "10116940",
+    "_id": "ftblibrary",
+    "_ver": "2101.1.41",
+    "_desc": "Common code for all GUI stuff in FTB Mods",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/972/575/256/256/638474885844428954.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ftb-quests-neoforge-2101.1.41.jar",
+    "url": "https://edge.forgecdn.net/files/10134/835/ftb-quests-neoforge-2101.1.41.jar",
+    "sha1": "775d2baf1de8005db76b89dc88c8de566f535729",
+    "size": 1748472,
+    "_mod": "FTB Quests (NeoForge)",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "289412",
+    "_vid": "10134835",
+    "_id": "ftbquests",
+    "_ver": "2101.1.41",
+    "_desc": "Questing Mod by FTB",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/972/571/256/256/638474884805475097.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+    "url": "https://edge.forgecdn.net/files/9434/81/ftb-teams-neoforge-2101.1.12.jar",
+    "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
+    "size": 308430,
+    "_mod": "FTB Teams (NeoForge)",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "404468",
+    "_vid": "9434081",
+    "_id": "ftbteams",
+    "_ver": "2101.1.12",
+    "_desc": "Library for mods that can utilize team progression",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/972/581/256/256/638474887222710106.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ftb-xmod-compat-neoforge-21.1.15.jar",
+    "url": "https://edge.forgecdn.net/files/10118/842/ftb-xmod-compat-neoforge-21.1.15.jar",
+    "sha1": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
+    "size": 156168,
+    "_mod": "FTB XMod Compat",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "889915",
+    "_vid": "10118842",
+    "_id": "ftbxmodcompat",
+    "_ver": "21.1.15",
+    "_desc": "Official multi-mod integrations support for the FTB Mods",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/850/409/256/256/638251965015898859.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+    "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
+    "size": 2392720,
+    "_mod": "Fzzy Config",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "hYykXjDp",
+    "_vid": "jRuOkBAG",
+    "_id": "fzzy_config",
+    "_ver": "0.7.7+fix1+1.21+neoforge",
+    "_desc": "Config API with automatic GUIs, powerful validation options, server-client sync, and more!",
+    "_icon": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png",
+    "_page": "https://modrinth.com/mod/fzzy-config",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+    "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+    "size": 639024,
+    "_mod": "Geckolib",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "8BmcQJ2H",
+    "_vid": "k7D9pAsm",
+    "_id": "geckolib",
+    "_ver": "4.9.6",
+    "_desc": "A 3D animation library for entities, blocks, items, armor, and more!",
+    "_icon": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
+    "_page": "https://modrinth.com/mod/geckolib",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/hotstuff-1.1.7.jar",
+    "url": "https://cdn.modrinth.com/data/UFCtLrRv/versions/p1qiZ6zk/hotstuff-1.1.7.jar",
+    "sha1": "8e93381dae43d8505f17c50dfa699e259e1dd463",
+    "size": 230310,
+    "_mod": "Hot's Aerostuff",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "UFCtLrRv",
+    "_vid": "p1qiZ6zk",
+    "_id": "hotstuff",
+    "_ver": "1.1.7",
+    "_desc": "A rabble of new Aeronautics bits",
+    "_icon": "https://cdn.modrinth.com/data/UFCtLrRv/11b14f91a3769adccad012747d85c73a70243983.gif",
+    "_page": "https://modrinth.com/mod/hots-aerostuff",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+    "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
+    "size": 368896,
+    "_mod": "ImmediatelyFast",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "5ZwdcRci",
+    "_vid": "EJzmEPZV",
+    "_id": "immediatelyfast",
+    "_ver": "1.6.15+1.21.1-neoforge",
+    "_desc": "Speed up immediate mode rendering in Minecraft",
+    "_icon": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
+    "_page": "https://modrinth.com/mod/immediatelyfast",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar",
+    "url": "https://cdn.modrinth.com/data/6txNkua3/versions/8fksg6yl/immersive_paintings-neoforge-1.21.1-0.8.2.jar",
+    "sha1": "b3e38ffcba8c639c2ac08074b6ddf7698f26cba4",
+    "size": 5562421,
+    "_mod": "Immersive Paintings",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "6txNkua3",
+    "_vid": "8fksg6yl",
+    "_id": "immersive_paintings",
+    "_ver": "0.8.2+1.21.1",
+    "_desc": "Drag and drop, pixelate and hang up beautiful art. On servers too.",
+    "_icon": "https://cdn.modrinth.com/data/6txNkua3/8c7abdd0a185dace29d4c4a0476f2d8af29475a9_96.webp",
+    "_page": "https://modrinth.com/mod/immersive-paintings",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/iris_bonk-1.21.1-0.1.5-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/28XrxART/versions/sWjNqN1x/iris_bonk-1.21.1-0.1.5-neoforge.jar",
+    "sha1": "d0f5ed6b74ba54d4bb509ea6901fd8f40010b330",
+    "size": 82414,
+    "_mod": "Iris Bonk",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "28XrxART",
+    "_vid": "sWjNqN1x",
+    "_id": "iris_bonk",
+    "_ver": "1.21.1-0.1.5",
+    "_desc": "Attempts fixing Iris breaking all mods core shaders.",
+    "_icon": "https://cdn.modrinth.com/data/28XrxART/688b1d17f40b46a6e02f045825dc658d9b57cba1_96.webp",
+    "_page": "https://modrinth.com/mod/irisbonk",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+    "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+    "size": 2540723,
+    "_mod": "Iris Shaders",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "YL57xq9U",
+    "_vid": "KduFYu4t",
+    "_id": "iris",
+    "_ver": "1.8.14-beta.1+1.21.1-neoforge",
+    "_desc": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+    "_icon": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+    "_page": "https://modrinth.com/mod/iris",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+    "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
+    "size": 726853,
+    "_mod": "Jade 🔍",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "nvQzSEkH",
+    "_vid": "eYz2YBGT",
+    "_id": "jade",
+    "_ver": "15.10.6+neoforge",
+    "_desc": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+    "_icon": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
+    "_page": "https://modrinth.com/mod/jade",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+    "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+    "size": 7104181,
+    "_mod": "Just Enough Items (JEI)",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "u6dRKJwZ",
+    "_vid": "Eynzc0hl",
+    "_id": "jei",
+    "_ver": "19.76.1.484",
+    "_desc": "View Items and Recipes",
+    "_icon": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp",
+    "_page": "https://modrinth.com/mod/jei",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar",
+    "url": "https://cdn.modrinth.com/data/ePVLCraM/versions/aUPIRrev/kaleidoscope_world_liquor-1.2.0-neoforge%2B1.21.1-fix.jar",
+    "sha1": "4787dc1ef402466e9b56e83806154ab7b1c96f21",
+    "size": 2667278,
+    "_mod": "Kaleidoscope World Liquor",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "ePVLCraM",
+    "_vid": "aUPIRrev",
+    "_id": "kaleidoscope_world_liquor",
+    "_ver": "1.2.0-neoforge+1.21.1-fix",
+    "_desc": "This mod adds more alcoholic drinks for the Kaleidoscope Tavern.",
+    "_icon": "https://cdn.modrinth.com/data/ePVLCraM/66d5ada083b4ea7473fa231708c139e0a4019184.png",
+    "_page": "https://modrinth.com/mod/kaleidoscope-world-liquor",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar",
+    "sha1": "e2ae2226f5fc0e79d48448ee6d77eeaf8714deb3",
+    "size": 3696498,
+    "_mod": "Kaleidoscope Cookery",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "v17FatAc",
+    "_vid": "COtTVhOl",
+    "_id": "kaleidoscope_cookery",
+    "_ver": "1.7.0-neoforge+mc1.21.1",
+    "_desc": "Cook all kinds of delicious food!",
+    "_icon": "https://cdn.modrinth.com/data/v17FatAc/7cd3074a15fb2027083b79fb54f6563cd49958ab.png",
+    "_page": "https://modrinth.com/mod/kaleidoscope-cookery",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar",
+    "sha1": "bf026cb97921749adf6155181d2f9639d37a7261",
+    "size": 1708047,
+    "_mod": "Kaleidoscope Tavern",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "r9RZvhiJ",
+    "_vid": "W9ILsQt7",
+    "_id": "kaleidoscope_tavern",
+    "_ver": "1.2.0-neoforge+mc1.21.1",
+    "_desc": "Focused on tavern-themed content, adding a complete brewing system along with a rich selection of decorative blocks to bring your tavern to life.",
+    "_icon": "https://cdn.modrinth.com/data/r9RZvhiJ/b96860512d16e72dcaa30b15cb0b9b25c18a38e8.png",
+    "_page": "https://modrinth.com/mod/kaleidoscopetavern",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+    "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar",
+    "sha1": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
+    "size": 618842,
+    "_mod": "Konkrete",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "J81TRJWm",
+    "_vid": "stJDU839",
+    "_id": "konkrete",
+    "_ver": "1.9.9-1.21-neoforge",
+    "_desc": "Just another boring library mod.",
+    "_icon": "https://cdn.modrinth.com/data/J81TRJWm/f27c753fd9ec7944b49f4fe2d7cfd32527340183_96.webp",
+    "_page": "https://modrinth.com/mod/konkrete",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/kotlinforforge-5.13.0-all.jar",
+    "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+    "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+    "size": 7364729,
+    "_mod": "Kotlin for Forge",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "ordsPcFz",
+    "_vid": "9ZlVvei8",
+    "_ver": "5.13.0",
+    "_desc": "Adds a Kotlin language loader and provides some optional utilities.",
+    "_icon": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp",
+    "_page": "https://modrinth.com/mod/kotlin-for-forge",
+    "_loaders": [
+      "forge",
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+    "url": "https://edge.forgecdn.net/files/9396/59/kubejs-neoforge-2101.7.2-build.381.jar",
+    "sha1": "c795402c73988ed0c03ce61767f9606aa1d606d8",
+    "size": 2295092,
+    "_mod": "KubeJS",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "238086",
+    "_vid": "9396059",
+    "_id": "kubejs",
+    "_ver": "2101.7.2-build.381",
+    "_desc": "Edit recipes, add new custom items, script world events, all in JavaScript!",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1053/159/256/256/638583716122159056.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/kubejs",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+    "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+    "size": 2023379,
+    "_mod": "LambDynamicLights - Dynamic Lights",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "yBW8D80W",
+    "_vid": "bOIG2u1l",
+    "_id": "lambdynlights",
+    "_ver": "4.8.12+1.21.1",
+    "_desc": "Adds dynamic lights to Minecraft as the most feature-complete and optimized dynamic lighting mod.",
+    "_icon": "https://cdn.modrinth.com/data/yBW8D80W/d4f5c3ff8df7caf024178b04eca6d69f95979cfe_96.webp",
+    "_page": "https://modrinth.com/mod/lambdynamiclights",
+    "_loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ]
+  },
+  {
+    "path": "mods/ldlib2-neoforge-1.21.1-2.2.51-all.jar",
+    "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/DrfVVKAZ/ldlib2-neoforge-1.21.1-2.2.51-all.jar",
+    "sha1": "e5d77cfd54f7cb9260479309cd9834cc6151cde6",
+    "size": 8495818,
+    "_mod": "LDLib",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "B1CBVXHX",
+    "_vid": "DrfVVKAZ",
+    "_id": "ldlib2",
+    "_ver": "mc1.21.1-2.2.51-neoforge",
+    "_desc": "LDLib is a libarary mod for custom rendering, modular gui.",
+    "_icon": "https://cdn.modrinth.com/data/B1CBVXHX/8c5935d38e8dd84397a4d34d3dbab67750995d34_96.webp",
+    "_page": "https://modrinth.com/mod/ldlib",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/lexiconfig-neoforge-1.4.22-novel.jar",
+    "url": "https://cdn.modrinth.com/data/D157Rgyf/versions/gwSEA3qm/lexiconfig-neoforge-1.4.22-novel.jar",
+    "sha1": "d47f6cee9957e17b3e13977cf9e535643ec34a0e",
+    "size": 65318,
+    "_mod": "Lexiconfig",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "D157Rgyf",
+    "_vid": "gwSEA3qm",
+    "_id": "lexiconfig",
+    "_ver": "1.4.22-novel",
+    "_desc": "This is a config API that aims to provide many integrations alongside other libraries, and to be as easy as possible to use, for both developers and users alike.",
+    "_icon": "https://cdn.modrinth.com/data/D157Rgyf/bafaa390dd900ce4f2074fd37c753a6753c67858_96.webp",
+    "_page": "https://modrinth.com/mod/lexiconfig",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/linearbearing-1.2.6.jar",
+    "own": "own/mods/linearbearing-1.2.6.jar",
+    "sha1": "6b3da63cd216da8c79f6d2fd1f8b11f910704173",
+    "size": 148396,
+    "_mod": "Create: Linear Bearing",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1556708",
+    "_vid": "8181069",
+    "_id": "linearbearing",
+    "_ver": "1.2.6",
+    "_desc": "This mod adds a working linear bearing for Create Aeronautics.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1831/829/256/256/639155807910212778.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-linear-bearing",
+    "_loaders": [
+      "neoforge"
+    ],
+    "_blocked": true
+  },
+  {
+    "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+    "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+    "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+    "size": 1023751,
+    "_mod": "Lithostitched",
+    "side": "server",
+    "_src": "modrinth",
+    "_pid": "XaDC71GB",
+    "_vid": "cZu4cHY3",
+    "_id": "lithostitched",
+    "_ver": "1.8.1-neoforge-21.1",
+    "_desc": "Library mod with new configurability and compatibility enhancements for worldgen",
+    "_icon": "https://cdn.modrinth.com/data/XaDC71GB/bc3425bcb318176adc7da99b6eec48787eed98d3.png",
+    "_page": "https://modrinth.com/mod/lithostitched",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
+    "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar",
+    "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
+    "size": 1075929,
+    "_mod": "Lootr",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "EltpO5cN",
+    "_vid": "SPOrIzX8",
+    "_id": "lootr",
+    "_ver": "1.21.1-1.11.38.127",
+    "_desc": "A mod that makes it so nobody misses out on Loot! All loot chests are instanced per player and visually unique.",
+    "_icon": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
+    "_page": "https://modrinth.com/mod/lootr",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/rH20L2Lp/versions/2mO9Xhpt/mcw-holidays-1.1.2-mc1.21.1neoforge.jar",
+    "sha1": "fbe2d2239fdab916120357ca3c45f582ca34f71d",
+    "size": 1012915,
+    "_mod": "Macaw's Holidays",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "rH20L2Lp",
+    "_vid": "2mO9Xhpt",
+    "_id": "mcwholidays",
+    "_ver": "1.1.2",
+    "_desc": "Adds Christmas & Halloween decorations, Christmas Tree, Lights, Garland, Candy canes...",
+    "_icon": "https://cdn.modrinth.com/data/rH20L2Lp/b6075bf7698016577b1329d4b048462ff6f9b0d3_96.webp",
+    "_page": "https://modrinth.com/mod/macaws-holidays",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/w4an97C2/versions/5U2kQZIL/mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+    "sha1": "13c1107caf26b2c60d8626b3658b26cc7f634b38",
+    "size": 525744,
+    "_mod": "Macaw's Lights and Lamps",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "w4an97C2",
+    "_vid": "5U2kQZIL",
+    "_id": "mcwlights",
+    "_ver": "1.1.5",
+    "_desc": "Adds vanilla styled lamps, torches, street lamps, paper lamps, wall lamps, slabs... Make your world brighter!",
+    "_icon": "https://cdn.modrinth.com/data/w4an97C2/23b3786d03ab6ed8b8df056d1123f20129175b6b_96.webp",
+    "_page": "https://modrinth.com/mod/macaws-lights-and-lamps",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+    "sha1": "9ccf250d2fa167a4b12634a0b273510b26e4f2de",
+    "size": 347845,
+    "_mod": "MezzConfig",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "7tEfOcA7",
+    "_vid": "EhHegHg5",
+    "_ver": "0.7.4",
+    "_desc": "Simple configuration library for Minecraft Mods",
+    "_icon": "https://cdn.modrinth.com/data/7tEfOcA7/afd8afef2372805ff11f89425284129eebf87a1c_96.webp",
+    "_page": "https://modrinth.com/mod/mezzconfig",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/minevegas-casino-neoforge-1.21.1-1.1.5.jar",
+    "url": "https://edge.forgecdn.net/files/10174/304/minevegas-casino-neoforge-1.21.1-1.1.5.jar",
+    "sha1": "9db40d211ddd19ab6a3e608f75c9409ce11b4d6f",
+    "size": 28168859,
+    "_mod": "MineVegas Casino",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1732776",
+    "_vid": "10174304",
+    "_id": "roulettecasino",
+    "_ver": "1.1.5",
+    "_desc": "Play blackjack, roulette, slots, and more using in-game items as bets, with themed casino decorations.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2100/844/256/256/639270164981495246.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/minevegas-casino",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+    "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+    "size": 643128,
+    "_mod": "ModernFix",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "nmDcB62a",
+    "_vid": "bxqTIGhS",
+    "_id": "modernfix",
+    "_ver": "5.28.0+mc1.21.1",
+    "_desc": "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!",
+    "_icon": "https://cdn.modrinth.com/data/nmDcB62a/2af94de5e08ae54567ee86b968fc7ce076d9fee5_96.webp",
+    "_page": "https://modrinth.com/mod/modernfix",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/moonlight-1.21.1-3.9.6-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+    "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
+    "size": 2394413,
+    "_mod": "Moonlight Lib",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "twkfQtEc",
+    "_vid": "RPo9xKin",
+    "_id": "moonlight",
+    "_ver": "1.21.1-3.9.6",
+    "_desc": "dynamic data pack and registration, villager activities, custom map marker and a lot more",
+    "_icon": "https://cdn.modrinth.com/data/twkfQtEc/icon.png",
+    "_page": "https://modrinth.com/mod/moonlight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+    "size": 73938,
+    "_mod": "Mouse Tweaks",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "aC3cM3Vq",
+    "_vid": "9I21YYxf",
+    "_id": "mousetweaks",
+    "_ver": "1.21-2.26.1-neoforge",
+    "_desc": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "_icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "_page": "https://modrinth.com/mod/mouse-tweaks",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
+    "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
+    "size": 11347884,
+    "_mod": "Naturalist",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "F8BQNPWX",
+    "_vid": "9Yn8ig4c",
+    "_id": "naturalist",
+    "_ver": "2.0.7+1.21.1-neoforge",
+    "_desc": "Adds 47 animals *(and 66 variants)* to your world with immersive behaviors and drops.",
+    "_icon": "https://cdn.modrinth.com/data/F8BQNPWX/e52917ba0f5ecc1d827f0d4465a15422e0584bf5_96.webp",
+    "_page": "https://modrinth.com/mod/naturalist",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+    "sha1": "e19721873bebc4dbc1674bb101af39d0ea406b95",
+    "size": 224657,
+    "_mod": "Nature's Compass",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "fPetb5Kh",
+    "_vid": "nFniEtJV",
+    "_id": "naturescompass",
+    "_ver": "1.21.1-3.4.0-neoforge",
+    "_desc": "Allows you to locate biomes anywhere in the world.",
+    "_icon": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
+    "_page": "https://modrinth.com/mod/natures-compass",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/nowheel-2.1.1+1.21.1neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/c47YxuuI/versions/3NKOvEei/nowheel-2.1.1%2B1.21.1neoforge.jar",
+    "sha1": "83c6885a3e980ffbd458e89b6e5bcceb410e6840",
+    "size": 86568,
+    "_mod": "Create: Nowheel",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "c47YxuuI",
+    "_vid": "3NKOvEei",
+    "_id": "nowheel",
+    "_ver": "2.1.1+1.21.1neoforge",
+    "_desc": "A powerful optimization mod for Create, unifying Flywheel and Entity Culling to improve frame rates, reduce micro-stutter, and fix bugs",
+    "_icon": "https://cdn.modrinth.com/data/c47YxuuI/9de67b1041fcad8f80fb0029349cc06e5b9cc244_96.webp",
+    "_page": "https://modrinth.com/mod/create-nowheel",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ObsidianUI-neoforge-0.2.9+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/E0L8mfJZ/versions/UzYZy4w6/ObsidianUI-neoforge-0.2.9%2Bmc1.21.1.jar",
+    "sha1": "0fc75757e7976e2b2c6fd8d048e6cec71d5aa787",
+    "size": 211727,
+    "_mod": "ObsidianUI",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "E0L8mfJZ",
+    "_vid": "UzYZy4w6",
+    "_id": "obsidianui",
+    "_ver": "0.2.9+mc1.21.1-neoforge",
+    "_desc": "SpruceUI unofficial architectury port. A Minecraft library mod which adds a new abstraction to create GUI interfaces.",
+    "_icon": "https://cdn.modrinth.com/data/E0L8mfJZ/ef2aaf4efa20d0cf33213e418c42e5a025720c8e.png",
+    "_page": "https://modrinth.com/mod/obsidianui",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/offroadstepup-0.5.1.jar",
+    "url": "https://cdn.modrinth.com/data/SFV6RPwE/versions/aaIULYZb/offroadstepup-0.5.1.jar",
+    "sha1": "7c1933962a57de032010a437ec76dfd565901541",
+    "size": 347149,
+    "_mod": "Create Offroad: Narrow Roads",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "SFV6RPwE",
+    "_vid": "aaIULYZb",
+    "_id": "offroadstepup",
+    "_ver": "0.5.1",
+    "_desc": "Blocks to make 3-block-wide vehicles easier.",
+    "_icon": "https://cdn.modrinth.com/data/SFV6RPwE/33fed482c09716c13dd238899fc74748f7c7918e_96.webp",
+    "_page": "https://modrinth.com/mod/create-offroad-narrow-roads",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/online-emotes-3.3.1+mc1.21.1-forge.jar",
+    "url": "https://cdn.modrinth.com/data/Dc4g4seU/versions/bMa9R0SG/online-emotes-3.3.1%2Bmc1.21.1-forge.jar",
+    "sha1": "6cf71fa2f720594038a5f467c7bf251180dfc0bc",
+    "size": 1016691,
+    "_mod": "Online Emotes",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "Dc4g4seU",
+    "_vid": "bMa9R0SG",
+    "_id": "online_emotes",
+    "_ver": "3.3.1+mc1.21.1-forge",
+    "_desc": "Allows players to see each other's emotes without emotecraft installed on the server.",
+    "_icon": "https://cdn.modrinth.com/data/Dc4g4seU/6313f6f4f772d8e75c9f0cb601ea2aa003a2fb9b_96.webp",
+    "_page": "https://modrinth.com/mod/online-emotes",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/particular-1.21.1-NeoForge-1.6.2.jar",
+    "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/cmqHOCrO/particular-1.21.1-NeoForge-1.6.2.jar",
+    "sha1": "41bab18ecf2ba4d78bba41959320ca1d36fb8654",
+    "size": 407500,
+    "_mod": "Particular ✨ Reforged",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "pYFUU6cq",
+    "_vid": "cmqHOCrO",
+    "_id": "particular",
+    "_ver": "1.6.2",
+    "_desc": "Particular is a mod that enhances Minecraft's ambience with many hand-crafted visual effects.",
+    "_icon": "https://cdn.modrinth.com/data/pYFUU6cq/152536579fe8e475149273b64cabdef764b3da9f_96.webp",
+    "_page": "https://modrinth.com/mod/particular-reforged",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/petrolpark-1.21.1-1.5.14.jar",
+    "url": "https://cdn.modrinth.com/data/ik2WZkTZ/versions/lRQX0OLg/petrolpark-1.21.1-1.5.14.jar",
+    "sha1": "c7374fcd9cc064d9288f6957d1a04ec90a8d3967",
+    "size": 7105841,
+    "_mod": "Petrolpark's Library",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "ik2WZkTZ",
+    "_vid": "lRQX0OLg",
+    "_id": "petrolpark",
+    "_ver": "1.21.1-1.5.14",
+    "_desc": "A library of shared features and utilities for my mods",
+    "_icon": "https://cdn.modrinth.com/data/ik2WZkTZ/3bb407298ce168f786b56e0ddc62a7539e94846f.png",
+    "_page": "https://modrinth.com/mod/petrolpark",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/petrolsparts-1.21.1-1.3.8.jar",
+    "url": "https://cdn.modrinth.com/data/AN0CZD9P/versions/SDyiqlIO/petrolsparts-1.21.1-1.3.8.jar",
+    "sha1": "1d2792c0c687792a836c01308c090a27d30575e7",
+    "size": 1031192,
+    "_mod": "Petrol's Parts",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "AN0CZD9P",
+    "_vid": "SDyiqlIO",
+    "_id": "petrolsparts",
+    "_ver": "1.21.1-1.3.8",
+    "_desc": "Unique kinetic components for Create",
+    "_icon": "https://cdn.modrinth.com/data/AN0CZD9P/642d649fd0ea1f4a226129205a2657c2610d9f56_96.webp",
+    "_page": "https://modrinth.com/mod/petrols-parts",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/pizzadelight-1.21.1-2.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/6VTyLLiG/versions/mwfioMaE/pizzadelight-1.21.1-2.0.1.jar",
+    "sha1": "210582448f4b97621bb3935eb66c423a846e1a14",
+    "size": 273654,
+    "_mod": "Pizza Delight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "6VTyLLiG",
+    "_vid": "mwfioMaE",
+    "_id": "pizzadelight",
+    "_ver": "1.21.1-2.0.2",
+    "_desc": "An addon mod for Farmer's Delight focused on pizza! Based on PizzaCraft",
+    "_icon": "https://cdn.modrinth.com/data/6VTyLLiG/d53e0319c92fee9c8667bd214395d8dc799b2314.png",
+    "_page": "https://modrinth.com/mod/pizzadelight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Placebo-1.21.1-9.9.4.jar",
+    "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar",
+    "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13",
+    "size": 326063,
+    "_mod": "Placebo",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "tCkE8p2N",
+    "_vid": "B5zbSVlT",
+    "_id": "placebo",
+    "_ver": "1.21.1-9.9.4",
+    "_desc": "Placebo is a library used by most of my mods.\nIt does not provide any game-relevant features on its own (save for maybe a couple debug commands).",
+    "_icon": "https://cdn.modrinth.com/data/tCkE8p2N/f5a71de378c2cc940efaa812da151c480cfdbbb6_96.webp",
+    "_page": "https://modrinth.com/mod/placebo",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/polymorph-neoforge-1.2.0+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/9yWvrF5o/polymorph-neoforge-1.2.0%2B1.21.1.jar",
+    "sha1": "fa6c5fa8a21229c85d564b47c73df7160b3bd4df",
+    "size": 172671,
+    "_mod": "Polymorph",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "tagwiZkJ",
+    "_vid": "9yWvrF5o",
+    "_id": "polymorph",
+    "_ver": "1.2.0+1.21.1",
+    "_desc": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+    "_icon": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+    "_page": "https://modrinth.com/mod/polymorph",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ponderjs-neoforge-1.21.1-2.4.0.jar",
+    "url": "https://cdn.modrinth.com/data/5A34Stj8/versions/BqhDf7W8/ponderjs-neoforge-1.21.1-2.4.0.jar",
+    "sha1": "9c35c5c31a613d58fc06e591e455bccfc3de6022",
+    "size": 1571893,
+    "_mod": "Ponder for KubeJS",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "5A34Stj8",
+    "_vid": "BqhDf7W8",
+    "_id": "ponderjs",
+    "_ver": "1.21.1-2.4.0+neoforge",
+    "_desc": "Create custom Ponder scenes with KubeJS.",
+    "_icon": "https://cdn.modrinth.com/data/5A34Stj8/aaf16a78312c979c7af6babb92035a9bee94d93b.png",
+    "_page": "https://modrinth.com/mod/ponder-kjs",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+    "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
+    "size": 84812,
+    "_mod": "Prickle",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "aaRl8GiW",
+    "_vid": "EE1FHDyD",
+    "_id": "prickle",
+    "_ver": "21.1.11",
+    "_desc": "Prickle is a JSON based configuration file format brought to Minecraft.",
+    "_icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "_page": "https://modrinth.com/mod/prickle",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2%2Bneoforge-mc1.21.1.jar",
+    "sha1": "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4",
+    "size": 18728584,
+    "_mod": "Steam 'n' Rails Neoforge",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "L3Jv0QZI",
+    "_vid": "czVeSmZo",
+    "_id": "railways",
+    "_ver": "0.3.0-beta.2+neoforge-mc1.21.1",
+    "_desc": "An unofficial port of Create: Steam 'n' Rails to 1.21.1.",
+    "_icon": "https://cdn.modrinth.com/data/L3Jv0QZI/179182a054901029eecf4ec5b15d414ed5bfddc6_96.webp",
+    "_page": "https://modrinth.com/mod/create-steam-n-rails-1.21.1",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/recepiesfromjoe-3.0.4-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/fVvxVhec/versions/pTkKBAPA/recepiesfromjoe-3.0.4-neoforge-1.21.1.jar",
+    "sha1": "4876ee759efd564b6501694a5d0586c1c3b582d7",
+    "size": 7250,
+    "_mod": "Exposure: Film Recepies",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "fVvxVhec",
+    "_vid": "pTkKBAPA",
+    "_id": "recepiesfromjoe",
+    "_ver": "1.0.0",
+    "_desc": "An Addon for the Exposure mod which gives you larger and higher quality film with custom recepies",
+    "_icon": "https://cdn.modrinth.com/data/fVvxVhec/ded95e111f0879e4e18654dbe3447de43ff1d2de_96.webp",
+    "_page": "https://modrinth.com/mod/exposure-film-recepies",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+    "url": "https://edge.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+    "sha1": "6c209e6b755ff26218efd55aedf2dea49183d29b",
+    "size": 7133477,
+    "_mod": "MrCrayfish's Furniture Mod: Refurbished",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "897116",
+    "_vid": "7473565",
+    "_id": "refurbished_furniture",
+    "_ver": "1.0.22",
+    "_desc": "The next generation of MrCrayfish's Furniture Mod, redesigned from the ground up with new models, sounds, and more!",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/934/904/256/256/638411339753659456.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/regions-unexplored-0.6.3-neoforge-21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Tkikq67H/versions/M9SMxdTX/regions-unexplored-0.6.3-neoforge-21.1.jar",
+    "sha1": "adf717dbb032ccaf7d100c0ba71bdea0fb21755a",
+    "size": 6641783,
+    "_mod": "Regions Unexplored",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "Tkikq67H",
+    "_vid": "M9SMxdTX",
+    "_id": "regions_unexplored",
+    "_ver": "0.6.3-neoforge-21.1",
+    "_desc": "A stack of new biomes spread across the Overworld and Nether!",
+    "_icon": "https://cdn.modrinth.com/data/Tkikq67H/e1e85f8a91f09154c2e822fd9a15e167c0230a31_96.webp",
+    "_page": "https://modrinth.com/mod/regions-unexplored",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+    "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+    "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+    "size": 484332,
+    "_mod": "Resourceful Lib",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "G1hIVOrD",
+    "_vid": "x99nCLTm",
+    "_id": "resourcefullib",
+    "_ver": "3.0.12",
+    "_desc": "Resourceful Lib",
+    "_icon": "https://cdn.modrinth.com/data/G1hIVOrD/52130f41d05162ce6d7d1832a47d3c238d102632_96.webp",
+    "_page": "https://modrinth.com/mod/resourceful-lib",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/rhino-2101.2.7-build.85.jar",
+    "url": "https://edge.forgecdn.net/files/8218/748/rhino-2101.2.7-build.85.jar",
+    "sha1": "370598a1d2321c8a705ce539eb970375f20150c3",
+    "size": 882075,
+    "_mod": "Rhino",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "416294",
+    "_vid": "8218748",
+    "_id": "rhino",
+    "_ver": "2101.2.7-build.85",
+    "_desc": "A fork of Mozilla's Rhino library, modified for use in mods",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1053/155/256/256/638583713150199979.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/rhino",
+    "_loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+    "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
+    "size": 76369,
+    "_mod": "Ritchie's Projectile Library",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "B3pb093D",
+    "_vid": "hZ6B2Z0x",
+    "_id": "ritchiesprojectilelib",
+    "_ver": "2.1.2",
+    "_desc": "A Minecraft modding library for better projectiles.",
+    "_icon": "https://cdn.modrinth.com/data/B3pb093D/4ce6318148468d8052271da2257230632e5e6847_96.webp",
+    "_page": "https://modrinth.com/mod/rpl",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/rusticdelight-neoforge-1.21-1.7.1.jar",
+    "url": "https://cdn.modrinth.com/data/foa4fGIH/versions/sAaG4pSA/rusticdelight-neoforge-1.21-1.7.1.jar",
+    "sha1": "697df889af0cec1823cf5330fca62bf7f6e5037f",
+    "size": 1031957,
+    "_mod": "Rustic Delight",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "foa4fGIH",
+    "_vid": "sAaG4pSA",
+    "_id": "rusticdelight",
+    "_ver": "1.7.1",
+    "_desc": "An add-on for Farmer's Delight that adds Pancakes, Cotton, Coffee, Bell Peppers, fried foods and more!",
+    "_icon": "https://cdn.modrinth.com/data/foa4fGIH/eecc99e281522f2291081c48176f0faa84c107bc.png",
+    "_page": "https://modrinth.com/mod/rustic-delight",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Sable_Cleanup_0.4.0.jar",
+    "url": "https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQAww/Sable_Cleanup_0.4.0.jar",
+    "sha1": "2e802b97d1086526976a1e3efeb07bd1ff3d9b20",
+    "size": 1085529,
+    "_mod": "Sable CleanUp",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "wVnz7KNf",
+    "_vid": "jSPWQAww",
+    "_id": "sablecleanup",
+    "_ver": "0.4.0",
+    "_desc": "Find every Sable sub-level on your server — loaded or not — and teleport, freeze, schematic, disassemble, delete it, and view it in 3D from one GUI.",
+    "_icon": "https://cdn.modrinth.com/data/wVnz7KNf/79a679a217a840f4b5b61d82b7b0a5f4cda077c8_96.webp",
+    "_page": "https://modrinth.com/mod/sable-cleanup",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sable_createaddition_compat-0.1.13.jar",
+    "url": "https://cdn.modrinth.com/data/5njdnAZ8/versions/x7OaOLDX/sable_createaddition_compat-0.1.13.jar",
+    "sha1": "560ad8f9818f03abdbd42f18a2a27102a3de7e79",
+    "size": 23908,
+    "_mod": "Create Additions - Sable Compat",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "5njdnAZ8",
+    "_vid": "x7OaOLDX",
+    "_id": "sable_createaddition_compat",
+    "_ver": "0.1.13",
+    "_desc": "This a small mods which provides compatability for Create Crafts and Additions Wires to work on Sable Sub-Levels.",
+    "_icon": "https://cdn.modrinth.com/data/5njdnAZ8/48d65e18ccf810e6d12d17795a55879240ba88de_96.webp",
+    "_page": "https://modrinth.com/mod/create-additions-sable-compat",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+    "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
+    "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf",
+    "size": 12986135,
+    "_mod": "Sable",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "T9PomCSv",
+    "_vid": "fg9dTRz9",
+    "_id": "sable",
+    "_ver": "2.0.6+mc1.21.1",
+    "_desc": "A library mod for interactive moving block structures, or \"sub-levels\"",
+    "_icon": "https://cdn.modrinth.com/data/T9PomCSv/8c0a8c64c9a5a8d446d0aa23d244cb9b52314a1d.png",
+    "_page": "https://modrinth.com/mod/sable",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sable-photomancy-1.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/hNGBYvQN/versions/hwxjOCxE/sable-photomancy-1.0.1.jar",
+    "sha1": "4f33a1ce8f4c241afe0963d7c96e2d612cc62ee1",
+    "size": 1607474,
+    "_mod": "Sable Photomancy",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "hNGBYvQN",
+    "_vid": "hwxjOCxE",
+    "_id": "sable_schematic_api",
+    "_ver": "1.0.1",
+    "_desc": "Capture form. Preserve memory. Project reality.",
+    "_icon": "https://cdn.modrinth.com/data/hNGBYvQN/1c3abe8356c10c1f5efb981ae47f2170181167a6_96.webp",
+    "_page": "https://modrinth.com/mod/sable-schematic-tool",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+    "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+    "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
+    "size": 77326,
+    "_mod": "Searchables",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "fuuu3xnx",
+    "_vid": "iEE85X0w",
+    "_id": "searchables",
+    "_ver": "1.0.2",
+    "_desc": "Searchables is a library mod that adds helper methods that allow for searching and filtering elements based on components, as well as offering built in auto-complete functionality.",
+    "_icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "_page": "https://modrinth.com/mod/searchables",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/seedviewer-neoforge-1.21.1-1.0.0.jar",
+    "url": "https://cdn.modrinth.com/data/aSuMLdn3/versions/XKYxlGr7/seedviewer-neoforge-1.21.1-1.0.0.jar",
+    "sha1": "681e69d2925551175833bd65a8ad770a59f0f0b1",
+    "size": 374438,
+    "_mod": "Seed Viewer",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "aSuMLdn3",
+    "_vid": "XKYxlGr7",
+    "_id": "seedviewer",
+    "_ver": "1.0.0",
+    "_desc": "Allows you to preview an entire seed in game or during world creation with several map types",
+    "_icon": "https://cdn.modrinth.com/data/aSuMLdn3/35c3265964f96f70e163534d95177b1cfa549374_96.webp",
+    "_page": "https://modrinth.com/mod/seed-viewer",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sg_tracks-1.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/minODzYR/versions/ptYeabcp/sg_tracks-1.2.0.jar",
+    "sha1": "66335dc42d889283c578d8d4bff872e0af1175ec",
+    "size": 92878,
+    "_mod": "SG Tracks",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "minODzYR",
+    "_vid": "ptYeabcp",
+    "_id": "sg_tracks",
+    "_ver": "1.2.0",
+    "_desc": "SG Tracks adds tracks that work like regular wheels for Create Aeronautics. You don't need any extra mounting blocks — just place the tracks directly on your machine and build your contraption.",
+    "_icon": "https://cdn.modrinth.com/data/minODzYR/8e95def0ecb6303416361fc6259e1b2b8b4ef687_96.webp",
+    "_page": "https://modrinth.com/mod/sg-tracks",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/shodscreatetacz-1.1-neoforge-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/XLK5O4fB/versions/hMwqdsVk/shodscreatetacz-1.1-neoforge-1.21.1.jar",
+    "sha1": "1a2c2e70458c964e2a2d46a33a24c3c2eac8f2b3",
+    "size": 231757,
+    "_mod": "Shod's Create and TacZ Bridge",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "XLK5O4fB",
+    "_vid": "hMwqdsVk",
+    "_id": "shodscreatetacz",
+    "_ver": "1.1",
+    "_desc": "A mod that makes a bridge between TacZ and Create.",
+    "_icon": "https://cdn.modrinth.com/data/XLK5O4fB/a578ee6378594d3919ee3c7d0792dce05492d2d1_96.webp",
+    "_page": "https://modrinth.com/mod/shods-tacz-and-create-bridge",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/simpleradio-neoforge-1.21.1-4.6.7.10.jar",
+    "url": "https://cdn.modrinth.com/data/S7b8mMXS/versions/L8SiUelt/simpleradio-neoforge-1.21.1-4.6.7.10.jar",
+    "sha1": "05696145b97187c23ba42f3b403ab7f242f17fbc",
+    "size": 1055815,
+    "_mod": "Simple Radio",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "S7b8mMXS",
+    "_vid": "L8SiUelt",
+    "_id": "simpleradio",
+    "_ver": "1.21.1-4.6.7.10",
+    "_desc": "This mod adds a simple radio you can use to communicate with your friends while far away!",
+    "_icon": "https://cdn.modrinth.com/data/S7b8mMXS/1b65a263007514900c55b224e33edf024f5a63c6_96.webp",
+    "_page": "https://modrinth.com/mod/simple-radio",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+    "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
+    "size": 1905793,
+    "_mod": "3D Skin Layers",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "zV5r3pPn",
+    "_vid": "OoBtZ9io",
+    "_id": "skinlayers3d",
+    "_ver": "1.12.0",
+    "_desc": "Render the player skin layer in 3d!",
+    "_icon": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
+    "_page": "https://modrinth.com/mod/3dskinlayers",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sliceanddice-4.3.4-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+    "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
+    "size": 1356389,
+    "_mod": "Create Slice & Dice",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "GmjmRQ0A",
+    "_vid": "D6mQaFRW",
+    "_id": "sliceanddice",
+    "_ver": "4.3.4",
+    "_desc": "Making automation for Farmers Delight more sensible",
+    "_icon": "https://cdn.modrinth.com/data/GmjmRQ0A/d2d4a1a5cfc7f1ececf50dc977021c62654ccdc8_96.webp",
+    "_page": "https://modrinth.com/mod/slice-and-dice",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+    "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+    "size": 1292934,
+    "_mod": "Sodium",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "AANobbMI",
+    "_vid": "uMOpc5uV",
+    "_id": "sodium",
+    "_ver": "mc1.21.1-0.8.13-neoforge",
+    "_desc": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+    "_icon": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+    "_page": "https://modrinth.com/mod/sodium",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sophisticated-thirst-upgrade.jar",
+    "url": "https://edge.forgecdn.net/files/8102/344/sophisticated-thirst-upgrade.jar",
+    "sha1": "788e5f75df0def9824b1a939e92aecffd0227d66",
+    "size": 21814,
+    "_mod": "Thirst Upgrade for Sophisticated Backpacks (Thirst Was Taken)",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1545641",
+    "_vid": "8102344",
+    "_id": "sophisticatedthirst",
+    "_ver": "0.1.8",
+    "_desc": "This mod adds an upgrade item to Sophisticated Backpacks similar to the feeding upgrade. The \"Thirst Upgrade\" makes it so that items that would replenish thirst from the \"Thirst was taken\" mod will automatically be used out of your backpack!",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1812/392/256/256/639145997459891825.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/thirst-upgrade-for-sophisticated-backpacks-thirst",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "url": "https://edge.forgecdn.net/files/10219/337/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "sha1": "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff",
+    "size": 1377347,
+    "_mod": "Sophisticated Backpacks",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "422301",
+    "_vid": "10219337",
+    "_id": "sophisticatedbackpacks",
+    "_ver": "3.26.27",
+    "_desc": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/375/56/256/256/637549610342642859.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+    "url": "https://edge.forgecdn.net/files/10157/968/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+    "sha1": "a5797277d2a948d8f05bb5848b896fbc266cb7aa",
+    "size": 1882482,
+    "_mod": "Sophisticated Core",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "618298",
+    "_vid": "10157968",
+    "_id": "sophisticatedcore",
+    "_ver": "1.5.49",
+    "_desc": "Library mod for Sophisticated mods",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/540/438/256/256/637866039314801108.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/struts-1.3.1.jar",
+    "url": "https://cdn.modrinth.com/data/sHO3MhQx/versions/BOTN7zzN/struts-1.3.1.jar",
+    "sha1": "131663d29e0dd944e03299b35bda18aefacd1932",
+    "size": 216678,
+    "_mod": "Strut Your Stuff (Struts)",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "sHO3MhQx",
+    "_vid": "BOTN7zzN",
+    "_id": "struts",
+    "_ver": "1.3.1",
+    "_desc": "Minecraft mod library for \"strut\" blocks, that span between two positions. Provides polished rendering, collision and interaction systems.",
+    "_icon": "https://cdn.modrinth.com/data/sHO3MhQx/9329eb4bb050b568ff494561bd6fac9cb92e4dc2_96.webp",
+    "_page": "https://modrinth.com/mod/strut-your-stuff",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/supplementaries-1.21.1-4.1.6-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/VhF1pW23/supplementaries-1.21.1-4.1.6-neoforge.jar",
+    "sha1": "be89c538c4509a03ec82989119dd0109094a0f04",
+    "size": 13947761,
+    "_mod": "Supplementaries",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "fFEIiSDQ",
+    "_vid": "VhF1pW23",
+    "_id": "supplementaries",
+    "_ver": "1.21.1-4.1.6",
+    "_desc": "Vanilla+ additions: Jars, signposts, faucets, weather vanes spring launchers, sconces, planters, lights, decoration and automation",
+    "_icon": "https://cdn.modrinth.com/data/fFEIiSDQ/e9f5f66fa3b67e54acb91258a1428d68311c58bc_96.webp",
+    "_page": "https://modrinth.com/mod/supplementaries",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+    "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+    "sha1": "8237c346cb4c4f5ef34e489d11fca1c4deae0753",
+    "size": 68563537,
+    "_mod": "[TaCZ] Timeless and Classics Zero",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "SzzJttH8",
+    "_vid": "ynVt8gti",
+    "_id": "tacz",
+    "_ver": "1.2.0-hotfix2",
+    "_desc": "The most Immersive and Customizable modern FPS experience in Minecraft - A complete Remaster of the TaC gun mod by the original team.",
+    "_icon": "https://cdn.modrinth.com/data/SzzJttH8/fd27766d2bb8390d284696b1dbd358f87e081439_96.webp",
+    "_page": "https://modrinth.com/mod/timeless-and-classics-zero",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/talking-heads-1.1.4+1.21.1+neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/Os35nfkh/versions/oneqXTGJ/talking-heads-1.1.4%2B1.21.1%2Bneoforge.jar",
+    "sha1": "3461d18f3d73878e1bcb44dd8a3b5e45ec1cff07",
+    "size": 281941,
+    "_mod": "Talking Heads",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "Os35nfkh",
+    "_vid": "oneqXTGJ",
+    "_id": "talkingheads",
+    "_ver": "1.1.4+1.21.1+neoforge",
+    "_desc": "Client-side Addon for Plasmo Voice & Simple Voice Chat, that scales player heads when they're talking.",
+    "_icon": "https://cdn.modrinth.com/data/Os35nfkh/110f6ce36576bda941750e2d3591a260a85963d6_96.webp",
+    "_page": "https://modrinth.com/mod/talkingheads",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/tfmg-1.21.1-1.3.3a-community.jar",
+    "url": "https://cdn.modrinth.com/data/hC1xYvnS/versions/o8aSx7yp/tfmg-1.21.1-1.3.3a-community.jar",
+    "sha1": "05869fc36732f40c1a23770208b0b7cb649373a6",
+    "size": 5631220,
+    "_mod": "Create: TFMG Community Edition",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "hC1xYvnS",
+    "_vid": "o8aSx7yp",
+    "_id": "tfmg",
+    "_ver": "1.3.3a",
+    "_desc": "Create: TFMG Community Edition is a fork of Create: TFMG by DrMangoTea that aims to fix as many bugs as we can.",
+    "_icon": "https://cdn.modrinth.com/data/hC1xYvnS/d3a8fb2ed43776c214a33bff66837939d7123d5c_96.webp",
+    "_page": "https://modrinth.com/mod/tfmg-community-edition",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/ThirstWasReclaimed-1.21.1-3.1.0.jar",
+    "url": "https://cdn.modrinth.com/data/B9HAFlgU/versions/J3pO45Mp/ThirstWasReclaimed-1.21.1-3.1.0.jar",
+    "sha1": "9bd406a496824695f9a2f242208fda69b2ae4bbe",
+    "size": 275783,
+    "_mod": "Thirst Was Reclaimed",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "B9HAFlgU",
+    "_vid": "J3pO45Mp",
+    "_id": "thirst",
+    "_ver": "1.21.1-3.1.0",
+    "_desc": "Brand-new take on thirst, reformation from Thirst Was Taken",
+    "_icon": "https://cdn.modrinth.com/data/B9HAFlgU/709d6f24dce1971dac9da1b7b1dc039af15ab42d.webp",
+    "_page": "https://modrinth.com/mod/thirst-was-reclaimed",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/touys-neoforge-1.21.1-1.1.0.jar",
+    "url": "https://cdn.modrinth.com/data/HHlTF7u0/versions/q1gpE9y4/touys-neoforge-1.21.1-1.1.0.jar",
+    "sha1": "0bbd073418a3999088564a135890fb35ab7582f1",
+    "size": 224764,
+    "_mod": "Sable Touys",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "HHlTF7u0",
+    "_vid": "q1gpE9y4",
+    "_id": "touys",
+    "_ver": "neoforge-1.1.0",
+    "_desc": "A collection of creative utilities for working with Sable's sub-levels",
+    "_icon": "https://cdn.modrinth.com/data/HHlTF7u0/64ddd0ab5c00ac24dea1d9727d23cebd4c23658d_96.webp",
+    "_page": "https://modrinth.com/mod/touys",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/tracks-neoforge-1_21_1-1_0_1.jar",
+    "url": "https://edge.forgecdn.net/files/8075/271/tracks-neoforge-1_21_1-1_0_1.jar",
+    "sha1": "afdc6686382acece3a3e4ec20d4b8ffde58ba638",
+    "size": 168388,
+    "_mod": "Create: Tracks - Fix edition",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1538085",
+    "_vid": "8075271",
+    "_id": "tracks",
+    "_ver": "1.0.1",
+    "_desc": "An unofficial fix for Create: Tracks that restores the ability to break track mounts using an axe or pickaxe.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/1798/885/256/256/639139176869677249.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/create-tracks-fix-edition",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/veil-neoforge-1.21.1-4.5.2.jar",
+    "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/IpGnlNgK/veil-neoforge-1.21.1-4.5.2.jar",
+    "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
+    "size": 3402614,
+    "_mod": "Veil",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "3KUWeVhG",
+    "_vid": "IpGnlNgK",
+    "_id": "veil",
+    "_ver": "4.5.2",
+    "_desc": "Upgrade your modding potential with cutting-edge rendering and game-engine features. Built for modders, by modders.",
+    "_icon": "https://cdn.modrinth.com/data/3KUWeVhG/bdbf851489b1ae47bee878c14a0c195fb63bf005_96.webp",
+    "_page": "https://modrinth.com/mod/veil",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/vista-1.21.1-6.1.0-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/zuARv1N7/versions/MwNhuimK/vista-1.21.1-6.1.0-neoforge.jar",
+    "sha1": "22b4054d5d222f6e56aaefe6ad4b639678137d1f",
+    "size": 5966522,
+    "_mod": "vista",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "zuARv1N7",
+    "_vid": "MwNhuimK",
+    "_id": "vista",
+    "_ver": "1.21.1-6.1.0",
+    "_desc": "Cameras, Tv, Live feed, cassette, security, gifs, television, mirrors",
+    "_icon": "https://cdn.modrinth.com/data/zuARv1N7/e989fd4aeb8a67e73c87e6db98850a5011b98a54_96.webp",
+    "_page": "https://modrinth.com/mod/vista_tv",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/voicechat-neoforge-1.21.1-2.6.28.jar",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar",
+    "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be",
+    "size": 4936883,
+    "_mod": "Simple Voice Chat",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "9eGKb6K1",
+    "_vid": "1xbK8gcD",
+    "_id": "voicechat",
+    "_ver": "neoforge-1.21.1-2.6.28",
+    "_desc": "A working voice chat in Minecraft!",
+    "_icon": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+    "_page": "https://modrinth.com/mod/simple-voice-chat",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+    "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+    "sha1": "6176c25900fe60afefce0a64d93b463e77b40481",
+    "size": 570318,
+    "_mod": "WATERFrAMES: Multimedia Displays",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "eBzFuVTM",
+    "_vid": "k9CuyOlM",
+    "_id": "waterframes",
+    "_ver": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+    "_desc": "This mod only adds a Frame and a Projector where you can put video or image URLs and frame shows it",
+    "_icon": "https://cdn.modrinth.com/data/eBzFuVTM/b356620619cbd63af459aa4f89a25caec13eb9df_96.webp",
+    "_page": "https://modrinth.com/mod/waterframes",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/watermedia-3.0.4.jar",
+    "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+    "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+    "size": 3481766,
+    "_mod": "WATERMeDIA: Multimedia API",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "G922NeHS",
+    "_vid": "Gx14WSSj",
+    "_id": "watermedia",
+    "_ver": "3.0.4",
+    "_desc": "Multimedia Library with a well designed API. Play Video, Audio and Images, fast HW decoding, Vulkan and OpenGL rendering.",
+    "_icon": "https://cdn.modrinth.com/data/G922NeHS/8eb5e4773c8de6ca3ab64da3117671abc7b0d84e.png",
+    "_page": "https://modrinth.com/mod/watermedia",
+    "_loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+    "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+    "size": 1118651,
+    "_mod": "YetAnotherConfigLib (YACL)",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "1eAoo2KR",
+    "_vid": "7TVdVtxF",
+    "_id": "yet_another_config_lib_v3",
+    "_ver": "3.8.2+1.21.1-neoforge",
+    "_desc": "A builder-based configuration library for Minecraft!",
+    "_icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "_page": "https://modrinth.com/mod/yacl",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/Zeta-1.1-41.jar",
+    "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+    "sha1": "494fda38fd83341e5b72d026e79218e61c2d9212",
+    "size": 763764,
+    "_mod": "Zeta",
+    "side": "both",
+    "_src": "modrinth",
+    "_pid": "MVARlG2f",
+    "_vid": "K1ud4eOu",
+    "_id": "zeta",
+    "_ver": "1.1-41",
+    "_desc": "Comprehensive Load-Bearing Library for Modular Mods",
+    "_icon": "https://cdn.modrinth.com/data/MVARlG2f/d09aff2a1c134defab38a19db7c7431df8173a14_96.webp",
+    "_page": "https://modrinth.com/mod/zeta",
+    "_loaders": [
+      "neoforge"
+    ]
+  },
+  {
+    "path": "mods/zoomify-neoforge-1.5.0.jar",
+    "own": "own/mods/zoomify-neoforge-1.5.0.jar",
+    "sha1": "eac3bdc05dfc7854e8afb718c57f4c010846caa7",
+    "size": 462903,
+    "_mod": "Zoomify++ (Neo)Forge",
+    "side": "both",
+    "_src": "curseforge",
+    "_pid": "1685479",
+    "_vid": "9305209",
+    "_id": "zoomify",
+    "_ver": "1.5.0",
+    "_desc": "Fork of Zoomify to add support for NeoForge and Forge.",
+    "_icon": "https://media.forgecdn.net/avatars/thumbnails/2032/160/256/256/639243456390957784.png",
+    "_page": "https://www.curseforge.com/minecraft/mc-mods/zoomify-plus-plus",
+    "_loaders": [
+      "neoforge"
+    ],
+    "_blocked": true
+  }
+]
