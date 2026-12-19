@@ -1,8 +1,8 @@
 {
   "server": {
     "name": "SteamLine SMP",
-    "host": "83.168.94.243",
-    "port": 30003
+    "host": "83.168.94.239",
+    "port": 50016
   },
   "minecraft": "1.21.1",
   "loader": {
