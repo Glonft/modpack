@@ -37,8 +37,8 @@
     },
     "appName": "SteamLine",
     "background": {
-      "file": "site/launcher/bg-a6eb9ad0f0cd.webp",
-      "dim": 5,
+      "file": "site/launcher/bg-fb7a991016e2.webp",
+      "dim": 40,
       "blur": 0
     },
     "layout": {
