@@ -3482,6 +3482,27 @@
     ]
   },
   {
+    "path": "mods/watermedia_binaries-3.0.4.jar",
+    "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+    "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+    "size": 152516392,
+    "_mod": "WATERMEDIA: Binaries",
+    "side": "client",
+    "_src": "modrinth",
+    "_pid": "4997XcoK",
+    "_vid": "1SMre5UN",
+    "_id": "watermedia_binaries",
+    "_ver": "3.0.4",
+    "_desc": "Binaries for WATERMeDIA: Multimedia API",
+    "_icon": "https://cdn.modrinth.com/data/4997XcoK/456a7cfb8968b1059c0b0bd365da699d2ccfef7e_96.webp",
+    "_page": "https://modrinth.com/mod/watermedia-binaries",
+    "_loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ]
+  },
+  {
     "path": "mods/watermedia-3.0.4.jar",
     "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
     "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
