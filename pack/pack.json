@@ -60,5 +60,12 @@
         "news"
       ]
     }
-  }
+  },
+  "blockedMods": [
+    {
+      "projectId": "m3F2KCrH",
+      "name": "Xray Glow (Spectator X Ray)",
+      "type": "resourcepack"
+    }
+  ]
 }
