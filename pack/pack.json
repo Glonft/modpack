@@ -67,5 +67,6 @@
       "name": "Xray Glow (Spectator X Ray)",
       "type": "resourcepack"
     }
-  ]
+  ],
+  "minLauncher": "0.16.1"
 }
