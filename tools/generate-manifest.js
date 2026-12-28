@@ -327,5 +327,9 @@ function copyDir(src, dest) {
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, 'manifest.json'), JSON.stringify(manifest, null, 2));
   const site = copyDir(path.join(repoDir, 'site'), outDir);
+  // {{launcher}} na stronie = nazwa launchera z panelu (w tytule karty i podglądzie linku na Discordzie)
+  const launcher = (manifest.appearance && manifest.appearance.appName) || `${manifest.server.name || 'Minecraft'} Launcher`;
+  const page = path.join(outDir, 'index.html');
+  fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replaceAll('{{launcher}}', () => launcher.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)));
   console.log(`manifest.json: ${files.length} plików, ${optional.length} dodatków, ${news.length} newsów, strona: ${site} plików, wersja ${manifest.version}`);
 })().catch((e) => fail(e.message));

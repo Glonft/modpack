@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MelinaSMP Launcher</title>
-<meta name="description" content="Pobierz launcher MelinaSMP i graj jednym kliknięciem.">
+<title>{{launcher}}</title>
+<meta name="description" content="Pobierz {{launcher}} i graj jednym kliknięciem.">
 <link rel="icon" href="favicon.png">
 <style>
   :root { --accent: #ffae1a; --on-accent: #221400; --bg: #110f15; --card: rgba(26, 23, 31, .72); }
@@ -41,7 +41,7 @@
 <script>
 const $ = (id) => document.getElementById(id);
 const linux = /Linux/i.test(navigator.userAgent) && !/Android/i.test(navigator.userAgent);
-const base = 'https://github.com/Glonft/launcher/releases/latest/download/';
+const page = 'https://github.com/Glonft/launcher/releases/latest';
 /** Ikona pokazuje się dopiero po wczytaniu właściwego obrazka – bez mignięcia starej. */
 function showIcon(src) {
   return new Promise((resolve) => {
@@ -59,7 +59,7 @@ function showIcon(src) {
   try {
     const m = await (await fetch('manifest.json', { cache: 'no-store' })).json();
     const a = m.appearance || {};
-    const name = a.appName || `${(m.server && m.server.name) || 'MelinaSMP'} Launcher`;
+    const name = a.appName || document.title;
     $('name').textContent = name;
     document.title = name;
     await showIcon(a.icon && a.icon.url ? a.icon.url : 'logo.png');
@@ -75,15 +75,15 @@ function showIcon(src) {
     }
   } catch {
     // bez manifestu: domyślny wygląd
-    $('name').textContent = 'MelinaSMP Launcher';
+    $('name').textContent = document.title;
     await showIcon('logo.png');
   }
   $('name').style.visibility = 'visible';
 
   // najnowsza wersja i właściwy plik (nazwa pliku może się zmienić razem z nazwą launchera)
-  let setup = `${base}MelinaSMP-Launcher-Setup.exe`;
-  let portable = `${base}MelinaSMP-Launcher-Portable.exe`;
-  let appimage = `${base}MelinaSMP-Launcher.AppImage`;
+  let setup = page;
+  let portable = page;
+  let appimage = page;
   let version = '';
   try {
     const r = await (await fetch('https://api.github.com/repos/Glonft/launcher/releases/latest')).json();
@@ -93,7 +93,7 @@ function showIcon(src) {
       else if (/-Portable\.exe$/i.test(f.name)) portable = f.browser_download_url;
       else if (/\.AppImage$/i.test(f.name)) appimage = f.browser_download_url;
     }
-  } catch { /* zostają stałe linki */ }
+  } catch { /* zostaje strona najnowszego wydania */ }
 
   $('dl').href = linux ? appimage : setup;
   $('dl-text').textContent = linux ? 'Pobierz launcher (Linux)' : 'Pobierz launcher';
