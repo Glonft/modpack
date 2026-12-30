@@ -68,5 +68,19 @@
       "type": "resourcepack"
     }
   ],
-  "minLauncher": "0.16.3"
+  "minLauncher": "0.16.3",
+  "changelog": [
+    {
+      "title": "mods update  and some new",
+      "date": "30.12.2026",
+      "items": [
+        "added:",
+        "Create: Train Parts",
+        "Sophisticated Storage",
+        "Advanced Peripherals",
+        "Gliders",
+        "Aero Dual Mount"
+      ]
+    }
+  ]
 }
