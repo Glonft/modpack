@@ -214,7 +214,7 @@
     "sha1": "21634e410ea4e5139ada90354fd8a84cf1b81ac0",
     "size": 84920,
     "_mod": "BaguetteLib",
-    "side": "server",
+    "side": "both",
     "_src": "modrinth",
     "_pid": "OfKzpbRU",
     "_vid": "uo6luGMV",
